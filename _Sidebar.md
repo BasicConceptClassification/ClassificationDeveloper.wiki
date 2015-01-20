@@ -1,7 +1,8 @@
 Table of Contents
-* User Stories
+* [Home](Home)
+* [Requirements](Requirements)
 * Mockups
-* [Meeting Agenda and Minutes](https://github.com/brontel/BasicConceptClassification/wiki/Meetings)
-* [Sprint Deliverables](https://github.com/brontel/BasicConceptClassification/wiki/Sprints)
-* Glossary
+* [Meeting Agenda and Minutes](Meetings)
+* [Sprint Deliverables](Sprints)
+* Developer Notes
 * 3rd Party Libraries and Resources
