@@ -1,45 +1,15 @@
-Based on the information found here: 
-https://eclass.srv.ualberta.ca/mod/page/view.php?id=1117658
+**Until January 23-ish, 2015, the Requirements documentation can be viewed [here](https://docs.google.com/a/ualberta.ca/document/d/1ukf7C3I1fp7YN2mwvbXvLp4cglpzJWSX1PBGZFMcEGI/edit?usp=sharing).** 
 
-May want to put in our repository as wiki pages. This way it’s grouped together with our code. Keep here for now?
 
-Italics means added to documentation below. 
+## Requirements for The Basic Concept Classification
 
-# Requirements
--	being able to search for a particular object (Classifiable) using string speak
--	how to break up strings into searchables
--	searches through tags?
--	nested maps? a.k.a objects nested in a tree under Subject Chains
--	make sure to extract words such as the, of, ect.
--	searching available for everyone, editing pages limited to login
--	adding/removing/editing limited
--	ask Rick about removability (was it discussed?) if only limited to admin or can a classifier do that?
--	available on the internet (working website)
--	ease of use for everyone
--	searches fast (code efficiently, try to test different search algorithms)
--	extendable (make sure good comments in code and clean code)
--	include pictures? currently just text, does it link to website of museum ect.
--	for the time being, have links to other sites. Will see if there is a particular GLAM that we can get other data from for further testing
--	predefined list of terms
--	allow new terms to be added (limited to Rick/admin ect.)
-
-# User Story 
-
-1.	Search for a Glam Object
-2.	Set searchable terms (Predefine a list of terms)
-3.	Add/Edit a Glam Object (as Curator)
-4.	Create and Login to a Curator account
- 
-
-Requirements for The Basic Concept Classification
-(Better title?)
-Project Overview
+### Project Overview
 The overall problem we plan to address from the project proposal...
 The main functionality we aim to provide...
 The main type of users that will use our software will be…
 The operational context in which the system is to be embedded….(does this mean on the web/using a web browser to view it?)
 
-# Product Backlog  
+### Product Backlog  
 (User Stories - decide on a format. 
 Must also have effort estimation - amount of effort - required to complete each one.
 Order doesn’t matter here - but maybe try to organize by roles for now. Generally first, then more specific. Numbered list - that way we can refer to them easily in other parts.)
@@ -73,7 +43,7 @@ a.	even a requirement?
 20.	As SOME ROLE (admin?), I want to create new accounts for classifiers to log in to.
 a.	if the classifier requests for an account, could become hectic - random people could ask. Might be better to leave it as an email to the admin?
 
-# Planning
+### Planning
 (Release plan - using bullets or using paragraphs?)
 
 ●	Sprint 0 (Jan 30)
@@ -98,24 +68,32 @@ a.	if the classifier requests for an account, could become hectic - random peopl
 
 (At the end of each each sprint, need to do an iteration planning. Must show progress in tackling the backlog somehow?)
 
-# Storyboarding
+### Storyboarding
 (Sketches/wireframes of a few key screens to give the overall look and feel of the application. Should also include a high-level user-interaction design.)
 
-# Project Glossary
+### Project Glossary
 (**from client**, any terms not relating to programming and such things. Format not set)
+
 **BCC** - Basic Concepts Classification - also known as the Classification.
+
 **Classify** - an action in which a Classifier can do to attach/label terms to a GLAM object. 
+
 **Classifiers** - Curators, librarians, archivers and others who have permission to classify GLAM objects by preset terms.
+
 **Concept strings/Subject Chains**: Is composed of terms that takes the form of (noun)(verb)(noun object). Concept strings are used to classify GLAM objects. For example, a Beaker would have a concept sting of (wide)(glass)(with)(pouring)(lip).
+
 **GLAM** - galleries, libraries, archives and museums
+
 **GLAM Objects/Classifiables**: Are items found in GLAM that can be classified using the BCC. This mainly includes archival documents, museum artifacts, and works of art.
-Terms - Are used to classify GLAM objects.
+
+**Terms** - Are used to classify GLAM objects.
 
 
 
 
-Resources
+### Resources
 (useful informational resources or links to other similar products that we reference.
 Put a link and brief description?)
-Basic Concepts Classification - 
-Sample BCC
+[Basic Concepts Classification](https://sites.google.com/a/ualberta.ca/rick-szostak/research/basic-concepts-classification-web-version-2013)
+
+[Sample BCC](https://sites.google.com/a/ualberta.ca/rick-szostak/publications/appendix-to-employing-a-synthetic-approach-to-subject-classification-across-glam/archaeology-object-name-list-used-by-the-us-national-parks-service)
