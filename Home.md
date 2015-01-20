@@ -2,10 +2,10 @@
 
 Welcome to the Basic Concept Classification wiki! Use the Table of Contents to the right side of the page to help you find what you're looking for. More to come!
 
-## Meeting Note
+## Recent Meeting Notes
 
-[January 20th](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/January-20th-Meeting-Note)
+[January 20th](Meeting-2015-1-20)
 
-## General Document
+## Requirements Documentation
 
-[Requirement](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/Requirement)
+[Requirements](Requirements)
