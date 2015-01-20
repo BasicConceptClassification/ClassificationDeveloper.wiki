@@ -1,2 +1,2 @@
 * Leader Rotation
-* (Leader Checklist)[Leader-ToDos]
+* [Leader Checklist](Leader-ToDos)
