@@ -4,5 +4,5 @@ Table of Contents
 * Mockups
 * [Meeting Agenda and Minutes](Meetings)
 * [Sprint Deliverables](Sprints)
-* Developer Notes
+* [Group Checklists](Group-Checklists)
 * 3rd Party Libraries and Resources
