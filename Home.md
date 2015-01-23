@@ -8,4 +8,4 @@ Welcome to the Basic Concept Classification wiki! Use the Table of Contents to t
 
 ## Requirements Documentation
 
-[Requirements](Requirements)
+[Requirements](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/Requirements)
