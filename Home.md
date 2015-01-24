@@ -4,7 +4,7 @@ Welcome to the Basic Concept Classification wiki! Use the Table of Contents to t
 
 ## Recent Meeting Notes
 
-[January 20th](Meeting-2015-1-23)
+[January 23rd](Meeting-2015-1-23)
 
 ## Requirements Documentation
 
