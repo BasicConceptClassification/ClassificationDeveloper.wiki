@@ -31,7 +31,7 @@ The main focus was getting a clearer idea about what the client wanted and finis
 | Wiki maintainer (helpers) | Bronte, (Kim, Jerry) |
 | Meeting Minutes Notetaker | Kim, Bronte          |
 | Contributed to the agenda | Everyone             |
-| Looked at backend options | Brandon and ...?     |
+| Looked at backend options | Brandon and Yu       |
 | Initialized project code  | Brandon              |
 | Set up AWS account        | Brandon              |
 
