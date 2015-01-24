@@ -6,5 +6,5 @@ Table of Contents
     * [Mockups and Storyboard](Requirements#storyboarding)
     * [Glossary](Requirements#project-glossary)
 * [Meeting Agenda and Minutes](Meetings)
-* [Group Checklists](Group-Checklists)
+* [Group Summary Events](Group-Summary-Events)
 * 3rd Party Libraries and Resources
