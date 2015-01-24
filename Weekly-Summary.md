@@ -2,10 +2,11 @@ Note: If your name is missed or some task you did is not mentioned, please conta
 
 ## Ending week of January 30, 2015
 End of sprint 0. 
-| Task | Who did it? |
-| ---- | ----------- |
-| Leader | Bronte |
-| Design documents.... | |
+
+| Task                      | Who did it?          |
+| ------------------------- | -------------------- |
+| Leader                    | Bronte               |
+| Design documents....      | ???                  |
 
 
 ## Ending week of January 23, 2015
