@@ -1,12 +1,43 @@
 Note: If your name is missed or some task you did is not mentioned, please contact the group so we're aware (and can add it in on your behalf.)
 
 ## Ending week of January 30, 2015
-End of sprint 0. 
+Regular tasks/wiki related items:
 
-| Task                      | Who did it?          |
+| Task                      | Assigned to          |
 | ------------------------- | -------------------- |
 | Leader                    | Bronte               |
-| Design documents....      | ???                  |
+| Meeting minutes           | - |
+| Wiki maintainer | - |
+| Transfer Requirements over to wiki | Kim |
+
+With Sprint 0 ending, here are the tasks that need to be completed by Friday, January 30, 2015 at ??:??.
+
+| Task                         | Assigned to          |
+| ---- | ---- |
+| Update backlog   | - |
+| Update Story Map | **Brandon?** |
+| Split Sprint 1 Stories into Tasks | (Everyone?) |
+| Update Release Plans | - |
+| Update Burndown chart      | - |
+| Sprint 0 Velocity | - |
+| Iteration planning  | - |
+| Sprint 1 Leader | - |
+
+Sprint 0 is at the end of this week. Here are some items that need to be completed before Friday's meeting:
+
+| Design documents      | Assigned to   |
+| ------------------------- | ---------- |
+| Website mockups           | Bronte |
+| UML                       | - |
+
+
+This week we also have to review the Requirements documentation of two other groups. Expected no more than 3 hours for each person per review (total, 6 hours max). To complete the task, you need to have read through the other teams' documentation and added your findings to the chart.
+
+| Requirements Review       | Who has done it? |
+| ---- | ---- |
+| Team 1 | - |
+| Team 2 | - |
+
 
 
 ## Ending week of January 23, 2015
