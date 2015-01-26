@@ -12,13 +12,13 @@ The operational context in which the system is to be embedded….(does this mean
 ### Product Backlog  
 Here are the user stories for our project, with the newest user stories at the bottom. The Effort Estimates are listed in bold at the end of the corresponding user story. Each user story is labeled as either High, Medium, or Low priority as H, M, L.
 
-1. **H**: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.
-2. As a general user, I want to be able to search without needing to be logged in.
-3. As a general user, I want to be able to search for items by provided terms.
-4. As a general user, I want to use a thesaurus when searching so that I can find the correct term to make my search more accurate.
-5. As a general user, when searching, I want a list of possible results sorted by relevance.
-6. As a general user when viewing the search results, I would like to follow a link to find more information about the item.
-7. As a classifier, I want to be able to log in.
+1. **H**: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website. _3_
+2. **H**: As a general user, I want to be able to search without needing to be logged in. _1_
+3. **H**: As a general user, I want to be able to search for items by provided terms.
+4. **L**: As a general user, I want to use a thesaurus when searching so that I can find the correct term to make my search more accurate.
+5. **M**: As a general user, when searching, I want a list of possible results sorted by relevance.
+6. **M**: As a general user when viewing the search results, I would like to follow a link to find more information about the item.
+7. **H**: As a classifier, I want to be able to log in.
 8. As a classifier, I want to be able to search like a general user even while logged in.
 9. As a classifier, I want to classify items found in art galleries, libraries, archives and museums using one website.
 10. As a classifier, I want to be able to classify items using one classification scheme.
