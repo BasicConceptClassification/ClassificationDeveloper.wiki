@@ -10,11 +10,9 @@ The main type of users that will use our software will be…
 The operational context in which the system is to be embedded….(does this mean on the web/using a web browser to view it?)
 
 ### Product Backlog  
-(User Stories - decide on a format. 
-Must also have effort estimation - amount of effort - required to complete each one.
-Order doesn’t matter here - but maybe try to organize by roles for now. Generally first, then more specific. Numbered list - that way we can refer to them easily in other parts.)
+Here are the user stories for our project, with the newest user stories at the bottom. The Effort Estimates are listed in bold at the end of the corresponding user story. Each user story is labeled as either High, Medium, or Low priority as H, M, L.
 
-1. As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.
+1. **H**: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.
 2. As a general user, I want to be able to search without needing to be logged in.
 3. As a general user, I want to be able to search for items by provided terms.
 4. As a general user, I want to use a thesaurus when searching so that I can find the correct term to make my search more accurate.
