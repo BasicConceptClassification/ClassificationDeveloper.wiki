@@ -14,34 +14,31 @@ The operational context in which the system is to be embedded….(does this mean
 Must also have effort estimation - amount of effort - required to complete each one.
 Order doesn’t matter here - but maybe try to organize by roles for now. Generally first, then more specific. Numbered list - that way we can refer to them easily in other parts.)
 
-1.	"As a <role>, I want <goal/desire> so that<benefit>" [Effort Estimation here?]
-2.	"As a <role>, I want <goal/desire>” [Effort Estimation here?]
-3.	As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.
-4.	As a general user, I want to be able to search without needing to be logged in.
-5.	As a general user, I want to be able to search for items using normal sentences or by provided terms.
-a.	how to break up a string into search terms - natural language parsing?
-b.	search by “terms” or “tags”
-c.	nested maps? a.k.a objects nested in a tree under Subject Chains
-i.	make sure to extract words such as the, of, etc.
-6.	As a general user, I want to use a thesaurus when searching so that I can find the correct item with the correct term.
-7.	As a general user, when viewing item information, I want to find related items through common terms that described the item.
-a.	better way of phrasing; the concept string used to classify it should link to something? There was a mention of item interconnectability, but nothing concrete I don’t recall.
-8.	As a general user when viewing item information, I would like to follow a link to find more information about the item.
-9.	As a classifier, I want to be able to log in so that I can classify items.
-10.	As a classifier, I want to be able to search like a general user even while logged in.
-11.	As a classifier, I want to classify items found in art galleries, libraries, archives and museums using one website.
-12.	As a classifier, I want to be able to classify items using one classification scheme.
-13.	As a classifier, I want to be able to classify items using terms from a collection of allowed terms.
-14.	As a classifier, I want to add new items from art galleries, libraries, archives and museums to the website so they can be classified.
-15.	As an administrator of the website, I want to use my web browser to manage the terms used when classifying items.
-16.	As an administrator, I want to approve new terms that a classifier may suggust to use when classifying an item.
-17.	As an administrator, I want to reject new terms that a classifier may suggest.
-18.	An an administrator, I want to update the thesaurus periodically.
-a.	how? frequency? automated?
-19.	As SOME ROLE, I want to be able to remove an item from the website.
-a.	even a requirement?
-20.	As SOME ROLE (admin?), I want to create new accounts for classifiers to log in to.
-a.	if the classifier requests for an account, could become hectic - random people could ask. Might be better to leave it as an email to the admin?
+1. As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.
+2. As a general user, I want to be able to search without needing to be logged in.
+3. As a general user, I want to be able to search for items by provided terms.
+4. As a general user, I want to use a thesaurus when searching so that I can find the correct term to make my search more accurate.
+5. As a general user, when searching, I want a list of possible results sorted by relevance.
+6. As a general user when viewing the search results, I would like to follow a link to find more information about the item.
+7. As a classifier, I want to be able to log in.
+8. As a classifier, I want to be able to search like a general user even while logged in.
+9. As a classifier, I want to classify items found in art galleries, libraries, archives and museums using one website.
+10. As a classifier, I want to be able to classify items using one classification scheme.
+11. As a classifier, I want to be able to classify items using terms from a collection of allowed terms.
+12. As a classifier, I want to add new items from art galleries, libraries, archives and museums to the website so they can be classified.
+13. As a classifier, I want to suggest new terms to be used when classifying.
+14. As a classifier, when adding a new item it does not have to be classified.
+15. As an administrator of the website, I want to use my web browser to manage the terms used when classifying items.
+16. As an administrator, I want to approve new terms that a classifier may suggest to use when classifying an item.
+17. As an administrator, I want to reject new terms that a classifier may suggest.
+18. An an administrator, I want to update the thesaurus by a click of a button on the website which will go to our sources and add/update to our thesaurus..
+19. As an administer, I want to be able to remove an item from the website.
+20. As an administer, I want to create new accounts for classifiers to log in to.
+21. As a want to be classifier, I want to be able to contact the administer easily to get access to classify items.
+22. As a classifier, I want to chose to add new items to classify or classify items that need to be classified.
+23. As a general user, I want to swap the search terms around to get different search results.
+24. As a classifer when I am suggesting a new term, I want to include a reason as to why the suggested term should be added to the Classification.
+
 
 ### Planning
 (Release plan - using bullets or using paragraphs?)
