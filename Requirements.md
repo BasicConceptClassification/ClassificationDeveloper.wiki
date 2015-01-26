@@ -10,32 +10,32 @@ The main type of users that will use our software will be…
 The operational context in which the system is to be embedded….(does this mean on the web/using a web browser to view it?)
 
 ### Product Backlog  
-Here are the user stories for our project, with the newest user stories at the bottom. The Effort Estimates are listed in bold at the end of the corresponding user story. Each user story is labeled as either High, Medium, or Low priority as H, M, L.
+Each user story is labeled as either High, Medium, or Low priority as H, M, L. These priority labels are then followed by the User Stories' Effort Estimate (1 point = 1 working day).
 
-1. **H**: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website. _3_
-2. **H**: As a general user, I want to be able to search without needing to be logged in. _1_
-3. **H**: As a general user, I want to be able to search for items by provided terms.
-4. **L**: As a general user, I want to use a thesaurus when searching so that I can find the correct term to make my search more accurate.
-5. **M**: As a general user, when searching, I want a list of possible results sorted by relevance.
-6. **M**: As a general user when viewing the search results, I would like to follow a link to find more information about the item.
-7. **H**: As a classifier, I want to be able to log in.
-8. As a classifier, I want to be able to search like a general user even while logged in.
-9. As a classifier, I want to classify items found in art galleries, libraries, archives and museums using one website.
-10. As a classifier, I want to be able to classify items using one classification scheme.
-11. As a classifier, I want to be able to classify items using terms from a collection of allowed terms.
-12. As a classifier, I want to add new items from art galleries, libraries, archives and museums to the website so they can be classified.
-13. As a classifier, I want to suggest new terms to be used when classifying.
-14. As a classifier, when adding a new item it does not have to be classified.
-15. As an administrator of the website, I want to use my web browser to manage the terms used when classifying items.
-16. As an administrator, I want to approve new terms that a classifier may suggest to use when classifying an item.
-17. As an administrator, I want to reject new terms that a classifier may suggest.
-18. An an administrator, I want to update the thesaurus by a click of a button on the website which will go to our sources and add/update to our thesaurus..
-19. As an administer, I want to be able to remove an item from the website.
-20. As an administer, I want to create new accounts for classifiers to log in to.
-21. As a want to be classifier, I want to be able to contact the administer easily to get access to classify items.
-22. As a classifier, I want to chose to add new items to classify or classify items that need to be classified.
-23. As a general user, I want to swap the search terms around to get different search results.
-24. As a classifer when I am suggesting a new term, I want to include a reason as to why the suggested term should be added to the Classification.
+1. **H**: _3_: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.
+2. **H**: _1_: As a general user, I want to be able to search without needing to be logged in.
+3. **H**: _2_: As a general user, I want to be able to search for items by provided terms.
+4. **L**: _2_: As a general user, I want to use a thesaurus when searching so that I can find the correct term to make my search more accurate.
+5. **M**: _1_: As a general user, when searching, I want a list of possible results sorted by relevance.
+6. **M**: _1_: As a general user when viewing the search results, I would like to follow a link to find more information about the item.
+7. **H**: _1_: As a classifier, I want to be able to log in.
+8. **H**: _1_: As a classifier, I want to be able to search like a general user even while logged in.
+9. **H**: _3_: As a classifier, I want to classify items found in art galleries, libraries, archives and museums using one website.
+10. **H**: _2_: As a classifier, I want to be able to classify items using one classification scheme.
+11. **M**: _1_: As a classifier, I want to be able to classify items using terms from a collection of allowed terms.
+12. **H**: _1_: As a classifier, I want to add new items from art galleries, libraries, archives and museums to the website so they can be classified.
+13. **L**: _1_: As a classifier, I want to suggest new terms to be used when classifying.
+14. **L**: _1_: As a classifier, when adding a new item it does not have to be classified.
+15. **M**: _2_: As an administrator of the website, I want to use my web browser to manage the terms used when classifying items.
+16. **L**: _1_: As an administrator, I want to approve new terms that a classifier may suggest to use when classifying an item.
+17. **L**: _1_: As an administrator, I want to reject new terms that a classifier may suggest.
+18. **L**: _2_: An an administrator, I want to update the thesaurus by a click of a button on the website which will go to our sources and add/update to our thesaurus..
+19. **M**: _1_: As an administer, I want to be able to remove an item from the website.
+20. **H**: _1_: As an administer, I want to create new accounts for classifiers to log in to.
+21. **L**: _1_: As a want to be classifier, I want to be able to contact the administer easily to get access to classify items.
+22. **L**: _1_: As a classifier, I want to chose to add new items to classify or classify items that need to be classified.
+23. **H**: _2_: As a general user, I want to swap the search terms around to get different search results.
+24. **L**: _1_: As a classifer when I am suggesting a new term, I want to include a reason as to why the suggested term should be added to the Classification.
 
 
 ### Planning
@@ -45,11 +45,11 @@ Here are the user stories for our project, with the newest user stories at the b
 
 ○	Be able to access basic data from our server on a web browser.
 
-○	User Stories:
+○	User Stories: None
 
 ●	Sprint 1 (Feb 13)
 
-○	User Stories:
+○	User Stories: 5, 6, 7, 8
 
 ●	Sprint 2 (Feb 27)
 
