@@ -41,11 +41,11 @@ Each user story is labeled as either High, Medium, or Low priority as H, M, L. T
 ### Planning
 (Release plan - using bullets or using paragraphs?)
 
-●	Sprint 0 (Jan 30)
+- Sprint 0 (Jan 30)
 
-○	Be able to access basic data from our server on a web browser.
+   - Be able to access basic data from our server on a web browser.
 
-○	User Stories: None
+   - User Stories: None
 
 ●	Sprint 1 (Feb 13)
 
