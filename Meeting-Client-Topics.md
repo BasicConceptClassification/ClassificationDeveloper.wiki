@@ -7,3 +7,9 @@ Current questions/things to prepare for client:
         - what happens when you remove a term and…
             - there is at least 1 term left. Is it still considered classified?
             - there are no terms left. Then it goes back into the “is not classified pile”?
+- mailto
+    - have the classifier send the email with their own structure, or have some online form (provide structure) which they need to fill out and then have that sent to the admin?
+    - temporary test could be simple mailto and then the proper is a webform?
+- the code
+    - github url
+    - transfer of copyright once completed - license? 
