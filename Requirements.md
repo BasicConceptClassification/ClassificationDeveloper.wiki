@@ -1,10 +1,7 @@
 ## Requirements for The Basic Concept Classification
 
 ### Project Overview
-The overall problem we plan to address from the project proposal...
-The main functionality we aim to provide...
-The main type of users that will use our software will be…
-The operational context in which the system is to be embedded….(does this mean on the web/using a web browser to view it?)
+Galleries, Libraries, Archives and Museums (GLAMs) around the workd have databases that are ineffective to search through due to isolated systems and a non-uniform vocabulary. **_Basic Concepts Classification_** hopes to address both these problems with an accessible, web-based platform for classification and search of the collections of GLAMs around the world. With this system, curators from different institutions will be able to add items efficiently to a shared database, and general users will be able to search through the database with an easy-to-use interface. The controlled vocabulary used in classifying GLAM objects will be easily navigated and learned, and the system will have the ability to expand as more institutions adopt it. 
 
 
 ### Product Backlog  
