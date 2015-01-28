@@ -37,27 +37,21 @@ Each user story is labeled as either High, Medium, or Low priority as H, M, L. T
 
 ### Planning
 For each sprint we've given a brief summary of the functionality we plan to release along with the corresponding user stories.
-
 - Sprint 0 (Jan 30)
    - Be able to access basic data from our server on a web browser.
    - User Stories: None
-
 - Sprint 1 (Feb 13)
    - Functionality: Able to login and search for dummy items from our database.
    - User Stories: 5, 6, 7, 8
-
 - Sprint 2 (Feb 27)
    - Functionality: Be able to search by terms only in the classification. Administrator can create and delete accounts of classifiers.
    - User Stories: 1, 2, 3, 20, 23
-
 - Sprint 3 (Mar 13)
    - Functionality: Classifiers are able to add and classify by controlled vocabulary to the database. Administrator is able to browse the controlled vocabulary.
    - User Stories: 9, 10, 11, 12, 15 (partial)
-
 - Sprint 4 (Mar 27)
    - Functionality: Classifiers can add new items to the database that are not yet classified. Normal users can send a request to have an account to classify items as well.
    - User Stories: 14, 15 (finish), 19, 21
-
 - Sprint 5 (Apr 10)
    - Functionality: Searching using the thesaurus to use correct terms. Classifiers can view items not classified so they can classify them. Classifiers can suggest new classification terms. Administrator can update the thesaurus.
    - User Stories: 4, 13, 16, 17, 18, 22, 24
@@ -67,7 +61,17 @@ For each sprint we've given a brief summary of the functionality we plan to rele
 (At the end of each each sprint, need to do an iteration planning. Must show progress in tackling the backlog somehow?)
 
 ### Storyboarding
-(Sketches/wireframes of a few key screens to give the overall look and feel of the application. Should also include a high-level user-interaction design.)
+Below we have a few mockups of a few key pages of the website created through lumzy. See the references section for a link to lumzy.
+
+**Splash page**. Any user can learn more about BCC and how it's used or they can view the current terms in the BCC. They can also search straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.
+   [insert image - need to post to github first, then hit image icon at top of page, copy the URL in browser and use that as a path to the image example: ![](https://github.com/github/training-kit/blob/master/images/professortocat.png]
+
+**Search Results**. Sorted by relevance. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item. You can also start a new search here.
+   [insert image]
+
+**Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below. If a term that the classifier wishes to use is not in the list, they can suggest a new one. The area to add the URL of the website of the GLAM that currently has that GLAM object is currently not shown.
+   [insert image]
+
 
 ### Project Glossary
 (**from client**, any terms not relating to programming and such things. Format not set)
