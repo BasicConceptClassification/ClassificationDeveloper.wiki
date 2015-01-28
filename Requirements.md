@@ -9,7 +9,8 @@ The operational context in which the system is to be embedded….(does this mean
 
 ### Product Backlog  
 Each user story is labeled as either High, Medium, or Low priority as H, M, L. These priority labels are then followed by the User Stories' Effort Estimate (1 point = 1 working day).  
-1. **H**: _3_: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.  
+
+1. **H**: _3_: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.
 2. **H**: _1_: As a general user, I want to be able to search without needing to be logged in.
 3. **H**: _2_: As a general user, I want to be able to search for items by provided terms.
 4. **L**: _2_: As a general user, I want to use a thesaurus when searching so that I can find the correct term to make my search more accurate.
