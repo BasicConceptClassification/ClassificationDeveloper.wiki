@@ -93,7 +93,9 @@ Below we have a few mockups of a few key pages of the website created through lu
 
 
 ### Resources
-Any useful informational resources or links to other similar products that we reference in the scope of this project. Make sure to include a link and brief description when adding new resources.
-[Basic Concepts Classification](https://sites.google.com/a/ualberta.ca/rick-szostak/research/basic-concepts-classification-web-version-2013): documentation on the Classification scheme used for GLAM objects.
-[Sample BCC](https://sites.google.com/a/ualberta.ca/rick-szostak/publications/appendix-to-employing-a-synthetic-approach-to-subject-classification-across-glam/archaeology-object-name-list-used-by-the-us-national-parks-service): Sample items classified using the Classification.
-[Dia](http://dia-installer.de/): used for high-level user-interaction diagram.
+Any useful informational resources or links to other similar products that we reference in the scope of this project. Make sure to include a link and brief description when adding new resources.  
+
+[Basic Concepts Classification](https://sites.google.com/a/ualberta.ca/rick-szostak/research/basic-concepts-classification-web-version-2013): documentation on the Classification scheme used for GLAM objects.  
+[Sample BCC](https://sites.google.com/a/ualberta.ca/rick-szostak/publications/appendix-to-employing-a-synthetic-approach-to-subject-classification-across-glam/archaeology-object-name-list-used-by-the-us-national-parks-service): sample items classified using the Classification.  
+[Dia](http://dia-installer.de/): used for high-level user-interaction diagram.  
+[Lumzy](http://lumzy.com/): used for mockups.
