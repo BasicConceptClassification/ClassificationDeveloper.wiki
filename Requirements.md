@@ -1,6 +1,3 @@
-**Until January 23-ish, 2015, the Requirements documentation can be viewed [here](https://docs.google.com/a/ualberta.ca/document/d/1ukf7C3I1fp7YN2mwvbXvLp4cglpzJWSX1PBGZFMcEGI/edit?usp=sharing).** 
-
-
 ## Requirements for The Basic Concept Classification
 
 ### Project Overview
@@ -49,19 +46,19 @@ For each sprint we've given a brief summary of the functionality we plan to rele
    - Functionality: Able to login and search for dummy items from our database.
    - User Stories: 5, 6, 7, 8
 
-Sprint 2 (Feb 27)
+- Sprint 2 (Feb 27)
    - Functionality: Be able to search by terms only in the classification. Administrator can create and delete accounts of classifiers.
    - User Stories: 1, 2, 3, 20, 23
 
-Sprint 3 (Mar 13)
+- Sprint 3 (Mar 13)
    - Functionality: Classifiers are able to add and classify by controlled vocabulary to the database. Administrator is able to browse the controlled vocabulary.
    - User Stories: 9, 10, 11, 12, 15 (partial)
 
-Sprint 4 (Mar 27)
+- Sprint 4 (Mar 27)
    - Functionality: Classifiers can add new items to the database that are not yet classified. Normal users can send a request to have an account to classify items as well.
    - User Stories: 14, 15 (finish), 19, 21
 
-Sprint 5 (Apr 10)
+- Sprint 5 (Apr 10)
    - Functionality: Searching using the thesaurus to use correct terms. Classifiers can view items not classified so they can classify them. Classifiers can suggest new classification terms. Administrator can update the thesaurus.
    - User Stories: 4, 13, 16, 17, 18, 22, 24
 
