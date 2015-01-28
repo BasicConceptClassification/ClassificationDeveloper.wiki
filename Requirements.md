@@ -8,8 +8,8 @@ The operational context in which the system is to be embedded….(does this mean
 
 
 ### Product Backlog  
-Each user story is labeled as either High, Medium, or Low priority as H, M, L. These priority labels are then followed by the User Stories' Effort Estimate (1 point = 1 working day).
-1. **H**: _3_: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.
+Each user story is labeled as either High, Medium, or Low priority as H, M, L. These priority labels are then followed by the User Stories' Effort Estimate (1 point = 1 working day).  
+1. **H**: _3_: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.  
 2. **H**: _1_: As a general user, I want to be able to search without needing to be logged in.
 3. **H**: _2_: As a general user, I want to be able to search for items by provided terms.
 4. **L**: _2_: As a general user, I want to use a thesaurus when searching so that I can find the correct term to make my search more accurate.
@@ -63,13 +63,13 @@ For each sprint we've given a brief summary of the functionality we plan to rele
 ### Storyboarding
 Below we have a few mockups of a few key pages of the website created through lumzy. See the references section for a link to lumzy.
 
-**Splash page**. Any user can learn more about BCC and how it's used or they can view the current terms in the BCC. They can also search straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.
+**Splash page**. Any user can learn more about BCC and how it's used or they can view the current terms in the BCC. They can also search straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.  
    [insert image - need to post to github first, then hit image icon at top of page, copy the URL in browser and use that as a path to the image example: ![](https://github.com/github/training-kit/blob/master/images/professortocat.png]
 
-**Search Results**. Sorted by relevance. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item. You can also start a new search here.
+**Search Results**. Sorted by relevance. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item. You can also start a new search here.  
    [insert image]
 
-**Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below. If a term that the classifier wishes to use is not in the list, they can suggest a new one. The area to add the URL of the website of the GLAM that currently has that GLAM object is currently not shown.
+**Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below. If a term that the classifier wishes to use is not in the list, they can suggest a new one. The area to add the URL of the website of the GLAM that currently has that GLAM object is currently not shown.  
    [insert image]
 
 
