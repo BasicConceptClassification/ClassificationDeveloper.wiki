@@ -6,9 +6,9 @@ The main functionality we aim to provide...
 The main type of users that will use our software will be…
 The operational context in which the system is to be embedded….(does this mean on the web/using a web browser to view it?)
 
+
 ### Product Backlog  
 Each user story is labeled as either High, Medium, or Low priority as H, M, L. These priority labels are then followed by the User Stories' Effort Estimate (1 point = 1 working day).
-
 1. **H**: _3_: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.
 2. **H**: _1_: As a general user, I want to be able to search without needing to be logged in.
 3. **H**: _2_: As a general user, I want to be able to search for items by provided terms.
@@ -74,28 +74,25 @@ Below we have a few mockups of a few key pages of the website created through lu
 
 
 ### Project Glossary
-(**from client**, any terms not relating to programming and such things. Format not set)
+**BCC** - Basic Concepts Classification - Also known as the Classification.
 
-**BCC** - Basic Concepts Classification - also known as the Classification.
+**Classify**: An action in which a Classifier can do to attach/label terms to a GLAM object. 
 
-**Classify** - an action in which a Classifier can do to attach/label terms to a GLAM object. 
-
-**Classifiers** - Curators, librarians, archivers and others who have permission to classify GLAM objects by preset terms.
+**Classifiers**: Curators, librarians, archivers and others who have permission to classify GLAM objects by preset terms.
 
 **Concept strings/Subject Chains**: Is composed of terms that takes the form of (noun)(verb)(noun object). Concept strings are used to classify GLAM objects. For example, a Beaker would have a concept sting of (wide)(glass)(with)(pouring)(lip).
 
+**Controlled Vocabulary**: The collection or set of terms that are allowed to be used when classifying a GLAM object.
+
 **GLAM** - galleries, libraries, archives and museums
 
-**GLAM Objects/Classifiables**: Are items found in GLAM that can be classified using the BCC. This mainly includes archival documents, museum artifacts, and works of art.
+**GLAM Objects/Classifiables**: Are items found in GLAM that can be classified using the BCC. This mainly includes archival documents, museum artifacts, and works of art. Eventually, journal articles and books will be included as well.
 
 **Terms** - Are used to classify GLAM objects.
 
 
-
-
 ### Resources
-(useful informational resources or links to other similar products that we reference.
-Put a link and brief description?)
-[Basic Concepts Classification](https://sites.google.com/a/ualberta.ca/rick-szostak/research/basic-concepts-classification-web-version-2013)
-
-[Sample BCC](https://sites.google.com/a/ualberta.ca/rick-szostak/publications/appendix-to-employing-a-synthetic-approach-to-subject-classification-across-glam/archaeology-object-name-list-used-by-the-us-national-parks-service)
+Any useful informational resources or links to other similar products that we reference in the scope of this project. Make sure to include a link and brief description when adding new resources.
+[Basic Concepts Classification](https://sites.google.com/a/ualberta.ca/rick-szostak/research/basic-concepts-classification-web-version-2013): documentation on the Classification scheme used for GLAM objects.
+[Sample BCC](https://sites.google.com/a/ualberta.ca/rick-szostak/publications/appendix-to-employing-a-synthetic-approach-to-subject-classification-across-glam/archaeology-object-name-list-used-by-the-us-national-parks-service): Sample items classified using the Classification.
+[Dia](http://dia-installer.de/): used for high-level user-interaction diagram.
