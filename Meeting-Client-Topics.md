@@ -1,19 +1,15 @@
 Current questions/things to prepare for client:
-- need mock ups of admin pages.
-    - admin home page
-    - removing term
-        - showing results of when you want to remove a term
-        - names, concept string
-        - what happens when you remove a term and…
-            - there is at least 1 term left. Is it still considered classified?
-            - there are no terms left. Then it goes back into the “is not classified pile”?
-- stages of classified?
-    - no url
-    - no terms
-    - must have name?
+- Can you edit already “classified” items? (Like add more terms?)
+    - who would have permission?
+- Can you take away terms from a classified item?
+     -who has permission?
+- removing a term
+    - showing results of when you want to remove a term
+    - names, concept string
+    - what happens when you remove a term and…
+        - there is at least 1 term left. Is it still considered classified?
+        - there are no terms left. Then it goes back into the “is not classified pile”?
+- thought for another discussion: if you have to remove that term and not substitute it, would those items be put under another list of “not completely classified” or would they still be “classified” after the removal of the term?
 - mailto
     - have the classifier send the email with their own structure, or have some online form (provide structure) which they need to fill out and then have that sent to the admin?
     - temporary test could be simple mailto and then the proper is a webform?
-- the code
-    - github url
-    - transfer of copyright once completed - license? 
