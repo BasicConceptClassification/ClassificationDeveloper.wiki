@@ -5,6 +5,8 @@ Table of Contents
     * [Release Plan](Requirements#planning)
     * [Mockups and Storyboard](Requirements#storyboarding)
     * [Glossary](Requirements#project-glossary)
+* [Acceptance Tests](Acceptance-Tests)
+* [Architecture](Architecture)
 * [Meeting Agenda and Minutes](Meetings)
 * [Developer Group Notes and To Dos](Important-Group-Things)
     * [Meeting/Sprint/Leader Checklists](Leader-ToDos)
