@@ -1,5 +1,18 @@
 Note: If your name is missed or some task you did is not mentioned, please contact the group so we're aware (and can add it in on your behalf.)
 
+## Ending week of February 6, 2015
+| Task                      | Assigned to          |
+| ------------------------- | -------------------- |
+| Leader                    | -              |
+| Meeting minutes           | - |
+| Wiki maintainer | - |
+
+| Task                      | Assigned to          |
+| ------------------------- | -------------------- |
+| Requirements Repairs | - |
+
+_(Add in information on task breakdown later - or link to another page.)_
+
 ## Ending week of January 30, 2015
 Regular tasks/wiki related items:
 
@@ -7,29 +20,23 @@ Regular tasks/wiki related items:
 | ------------------------- | -------------------- |
 | Leader                    | Bronte               |
 | Meeting minutes           | - |
-| Wiki maintainer | - |
+| Wiki maintainer | Kim, Bronte |
 | Transfer Requirements over to wiki | Kim |
 
-With Sprint 0 ending, here are the tasks that need to be completed by Friday, January 30, 2015 at ??:??.
+With Sprint 0 ending, here are the tasks that need to be completed by Friday, January 30, 2015 at ??:??. Some of these tasks can be done by certain people or just done as a group.
 
 | Task                         | Assigned to          |
 | ---- | ---- |
-| Update backlog   | - |
-| Update Story Map | **Brandon?** |
-| Split Sprint 1 Stories into Tasks | (Everyone?) |
+| Website mockups           | Bronte |
 | Update Release Plans | - |
-| Update Burndown chart      | - |
-| Sprint 0 Velocity | - |
+| Update requirements from client meeting | - |
+| Split Sprint 1 Stories into Tasks | (Everyone?) |
+| Create iteration burndown of task hours | - |
+| Create Release Burndown chart/table  | - |
+| Create Velocity chart/table | - |
+| Create accumulation of story points chart/table | - |
 | Iteration planning  | - |
 | Sprint 1 Leader | - |
-
-Sprint 0 is at the end of this week. Here are some items that need to be completed before Friday's meeting:
-
-| Design documents      | Assigned to   |
-| ------------------------- | ---------- |
-| Website mockups           | Bronte |
-| UML                       | - |
-
 
 This week we also have to review the Requirements documentation of two other groups. Expected no more than 3 hours for each person per review (total, 6 hours max). To complete the task, you need to have read through the other teams' documentation and added your findings to the chart.
 
@@ -37,8 +44,6 @@ This week we also have to review the Requirements documentation of two other gro
 | ---- | ---- |
 | Team 1 | - |
 | Team 2 | - |
-
-
 
 ## Ending week of January 23, 2015
 The main focus was getting a clearer idea about what the client wanted and finish up the first draft of the requirements documentation. While some tasks were started/finished individually, a good chunk of the work was done during meetings to get input from everybody.
