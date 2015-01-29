@@ -1,4 +1,4 @@
-Current questions/things to prepare for client:
+Eventual questions/topics to prepare for client:
 - Can you edit already “classified” items? (Like add more terms?)
     - who would have permission?
 - Can you take away terms from a classified item?
