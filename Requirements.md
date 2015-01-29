@@ -54,9 +54,8 @@ For each sprint we've given a brief summary of the functionality we plan to rele
    - Functionality: Searching using the thesaurus to use correct terms. Classifiers can view items not classified so they can classify them. Classifiers can suggest new classification terms. Administrator can update the thesaurus.
    - User Stories: 4, 13, 16, 17, 18, 22, 24
 
-(Also require a story map; graphical if a product backlog.)
-
 (At the end of each each sprint, need to do an iteration planning. Must show progress in tackling the backlog somehow?)
+[insert story map here]
 
 ### Storyboarding
 Below we have a few mockups of a few key pages of the website created through lumzy. See the references section for a link to lumzy.
