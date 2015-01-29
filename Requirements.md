@@ -55,6 +55,7 @@ For each sprint we've given a brief summary of the functionality we plan to rele
    - User Stories: 4, 13, 16, 17, 18, 22, 24
 
 (At the end of each each sprint, need to do an iteration planning. Must show progress in tackling the backlog somehow?)
+  
 ![](https://github.com/BasicConceptClassification/ClassificationDeveloper/blob/master/wiki/story_map.png)
 
 ### Storyboarding
