@@ -59,16 +59,43 @@ For each sprint we've given a brief summary of the functionality we plan to rele
 ![](https://github.com/BasicConceptClassification/ClassificationDeveloper/blob/master/wiki/story_map.png)
 
 ### Storyboarding
-Below we have a few mockups of a few key pages of the website created through lumzy. See the references section for a link to lumzy.
+Below we have mockups of most of the pages created through lumzy (see References). Order of pages will go from a general user, to a classifier and finally to an administrator. If a link or menu item is in brackets, that means it will only appear if the current User has permission (classifier, administrator). 
 
-**Splash page**. Any user can learn more about BCC and how it's used or they can view the current terms in the BCC. They can also search straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.  
-   [insert image - need to post to github first, then hit image icon at top of page, copy the URL in browser and use that as a path to the image example: ![](https://github.com/github/training-kit/blob/master/images/professortocat.png]
+**Splash/Home page**. Any user can learn more about BCC and how it's used or they can view the current terms in the BCC. They can also search straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.  
 
-**Search Results**. Sorted by relevance. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item. You can also start a new search here.  
-   [insert image]
+   [[images/mockups/splash_page.jpg]]
 
-**Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below. If a term that the classifier wishes to use is not in the list, they can suggest a new one. The area to add the URL of the website of the GLAM that currently has that GLAM object is currently not shown.  
-   [insert image]
+**Searching Aid (Name undecided)**. Any user can search from the search bar, or they can go to a special page that will help them search through the BCC. Users will be able to add any term they want from BCC below or remove a term from the search bar. The order of terms will generate different results, so Users can also Swap the order of the terms. By using a combination of terms, they can search for GLAM objects. 
+
+    [[images/mockups/search_aid.jpg]]
+
+**Search Results**. Sorted by relevance - of most terms that match the search. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item.  
+
+   [[images/mockups/search_res.jpg]]
+
+**The Classification**. Any User can access this page and see the current terms in the Classification. If the User is a Classifier then they can suggest a term from this page. 
+
+    [INSERT IMAGE]
+
+**About/Help**. Anyone can read more about the BCC and how it works.  
+
+   [[images/mockups/about_help.jpg]]
+
+**Contact Us**.
+
+    [[images/mockups/contact_us.jpg]]
+
+**Log in/Out**. The login screen is below, and if you hit the log out button, you go back to the splash page. Once a Classifier logs in, they go to their own splash page.
+
+    [[images/mockups/login.jpg]]
+
+**Classifier Splash Page**. Classifiers can search straight from this page just like the General User's splash Home page. In addition, they can classify GLAM objects from the list below that have not been classified yet, or they can add their own GLAM object and classify that. 
+
+    [[images/mockups/classify_splash.jpg]]
+
+**Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below. If a term that the classifier wishes to use is not in the list, they can suggest a new one.  
+
+   [[images/mockups/adding.jpg]]
 
 
 ### Project Glossary
