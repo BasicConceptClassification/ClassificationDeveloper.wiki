@@ -73,10 +73,7 @@ Below we have mockups of most of the pages created through lumzy (see References
 **The Classification**. Any User can access this page and see the current terms in the Classification. If the User is a Classifier then they can suggest a term from this page.  
 [[images/mockups/bcc.jpg]]
 
-**About/Help**. Anyone can read more about the BCC and how it works.  
-[[images/mockups/about_help.jpg]]
-
-**Contact Us**.  
+**Contact Us**. Contact information. 
 [[images/mockups/contact_us.jpg]]
 
 **Log in/Out**. The login screen is below, and if you hit the log out button, you go back to the splash page. Once a Classifier logs in, they go to their own splash page.  
