@@ -1,7 +1,7 @@
 ## Requirements for The Basic Concept Classification
 
 ### Project Overview
-Galleries, Libraries, Archives and Museums (GLAMs) around the workd have databases that are ineffective to search through due to isolated systems and a non-uniform vocabulary. **_Basic Concepts Classification_** hopes to address both these problems with an accessible, web-based platform for classification and search of the collections of GLAMs around the world. With this system, curators from different institutions will be able to add items efficiently to a shared database, and general users will be able to search through the database with an easy-to-use interface. The controlled vocabulary used in classifying GLAM objects will be easily navigated and learned, and the system will have the ability to expand as more institutions adopt it. 
+Galleries, Libraries, Archives and Museums (GLAMs) around the world have databases that are ineffective to search through due to isolated systems and a non-uniform vocabulary. **_Basic Concepts Classification_** hopes to address both these problems with an accessible, web-based platform for classification and search of the collections of GLAMs around the world. With this system, curators from different institutions will be able to add items efficiently to a shared database, and general users will be able to search through the database with an easy-to-use interface. The controlled vocabulary used in classifying GLAM objects will be easily navigated and learned, and the system will have the ability to expand as more institutions adopt it. 
 
 
 ### Product Backlog  
@@ -62,40 +62,31 @@ For each sprint we've given a brief summary of the functionality we plan to rele
 Below we have mockups of most of the pages created through lumzy (see References). Order of pages will go from a general user, to a classifier and finally to an administrator. If a link or menu item is in brackets, that means it will only appear if the current User has permission (classifier, administrator). 
 
 **Splash/Home page**. Any user can learn more about BCC and how it's used or they can view the current terms in the BCC. They can also search straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.  
+[[images/mockups/splash_page.jpg]]
 
-   [[images/mockups/splash_page.jpg]]
-
-**Searching Aid (Name undecided)**. Any user can search from the search bar, or they can go to a special page that will help them search through the BCC. Users will be able to add any term they want from BCC below or remove a term from the search bar. The order of terms will generate different results, so Users can also Swap the order of the terms. By using a combination of terms, they can search for GLAM objects. 
-
-    [[images/mockups/search_aid.jpg]]
+**Searching Aid (Name undecided)**. Any user can search from the search bar, or they can go to a special page that will help them search through the BCC. Users will be able to add any term they want from BCC below or remove a term from the search bar. The order of terms will generate different results, so Users can also Swap the order of the terms. By using a combination of terms, they can search for GLAM objects.  
+[[images/mockups/search_aid.jpg]]
 
 **Search Results**. Sorted by relevance - of most terms that match the search. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item.  
+[[images/mockups/search_res.jpg]]
 
-   [[images/mockups/search_res.jpg]]
-
-**The Classification**. Any User can access this page and see the current terms in the Classification. If the User is a Classifier then they can suggest a term from this page. 
-
-    [INSERT IMAGE]
+**The Classification**. Any User can access this page and see the current terms in the Classification. If the User is a Classifier then they can suggest a term from this page.  
+[[images/mockups/bcc.jpg]]
 
 **About/Help**. Anyone can read more about the BCC and how it works.  
+[[images/mockups/about_help.jpg]]
 
-   [[images/mockups/about_help.jpg]]
+**Contact Us**.  
+[[images/mockups/contact_us.jpg]]
 
-**Contact Us**.
+**Log in/Out**. The login screen is below, and if you hit the log out button, you go back to the splash page. Once a Classifier logs in, they go to their own splash page.  
+[[images/mockups/login.jpg]]
 
-    [[images/mockups/contact_us.jpg]]
-
-**Log in/Out**. The login screen is below, and if you hit the log out button, you go back to the splash page. Once a Classifier logs in, they go to their own splash page.
-
-    [[images/mockups/login.jpg]]
-
-**Classifier Splash Page**. Classifiers can search straight from this page just like the General User's splash Home page. In addition, they can classify GLAM objects from the list below that have not been classified yet, or they can add their own GLAM object and classify that. 
-
-    [[images/mockups/classify_splash.jpg]]
+**Classifier Splash Page**. Classifiers can search straight from this page just like the General User's splash Home page. In addition, they can classify GLAM objects from the list below that have not been classified yet, or they can add their own GLAM object and classify that.   
+[[images/mockups/classification_splash.jpg]]
 
 **Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below. If a term that the classifier wishes to use is not in the list, they can suggest a new one.  
-
-   [[images/mockups/adding.jpg]]
+[[images/mockups/adding.jpg]]
 
 
 ### Project Glossary
