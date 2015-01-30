@@ -31,7 +31,7 @@ Regular tasks/wiki related items:
 | Wiki maintainer           | Kim, Bronte |
 | Transfer Requirements over to wiki | Kim |
 
-With Sprint 0 ending, here are the tasks that need to be completed by Friday, January 30, 2015 at ??:??. Some of these tasks can be done by certain people or just done as a group.
+With Sprint 0 ending, here are the tasks that need to be completed by Friday, January 30, 2015 at 23:59. Some of these tasks can be done by certain people or just done as a group.
 
 | Task                         | Assigned to          |
 | ---- | ---- |
@@ -43,8 +43,8 @@ This week we also have to review the Requirements documentation of two other gro
 
 | Requirements Review       | Who has done it? |
 | ---- | ---- |
-| Team 1 | - |
-| Team 2 | - |
+| Team 1 | Everyone |
+| Team 2 | Everyone |
 
 ## Ending week of January 23, 2015
 The main focus was getting a clearer idea about what the client wanted and finish up the first draft of the requirements documentation. While some tasks were started/finished individually, a good chunk of the work was done during meetings to get input from everybody.
