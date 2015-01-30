@@ -3,15 +3,23 @@ Note: If your name is missed or some task you did is not mentioned, please conta
 ## Ending week of February 6, 2015
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
-| Leader                    | -              |
+| Leader                    | Bronte?              |
 | Meeting minutes           | - |
-| Wiki maintainer | - |
+| Wiki maintainer           | Kim |
 
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
-| Requirements Repairs | - |
+| Requirements Repairs | (Everyone) |
 
-_(Add in information on task breakdown later - or link to another page.)_
+| End of Sprint 1 Task | Who did it? |
+| ---- | ---- |
+| Update Release Plans      | - |
+| Update requirements from client meeting | - |
+| Create iteration burndown of task hours | - |
+| Create Release Burndown chart/table  | - |
+| Create Velocity chart/table | - |
+| Create accumulation of story points chart/table | - |
+
 
 ## Ending week of January 30, 2015
 Regular tasks/wiki related items:
@@ -19,8 +27,8 @@ Regular tasks/wiki related items:
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
 | Leader                    | Bronte               |
-| Meeting minutes           | - |
-| Wiki maintainer | Kim, Bronte |
+| Meeting minutes           | Kim |
+| Wiki maintainer           | Kim, Bronte |
 | Transfer Requirements over to wiki | Kim |
 
 With Sprint 0 ending, here are the tasks that need to be completed by Friday, January 30, 2015 at ??:??. Some of these tasks can be done by certain people or just done as a group.
@@ -28,15 +36,8 @@ With Sprint 0 ending, here are the tasks that need to be completed by Friday, Ja
 | Task                         | Assigned to          |
 | ---- | ---- |
 | Website mockups           | Bronte |
-| Update Release Plans | - |
-| Update requirements from client meeting | - |
-| Split Sprint 1 Stories into Tasks | (Everyone?) |
-| Create iteration burndown of task hours | - |
-| Create Release Burndown chart/table  | - |
-| Create Velocity chart/table | - |
-| Create accumulation of story points chart/table | - |
-| Iteration planning  | - |
-| Sprint 1 Leader | - |
+| Iteration Plan: Split Sprint 1 Stories into Tasks  | Everyone |
+| Sprint 1 Leader | Bronte? |
 
 This week we also have to review the Requirements documentation of two other groups. Expected no more than 3 hours for each person per review (total, 6 hours max). To complete the task, you need to have read through the other teams' documentation and added your findings to the chart.
 
