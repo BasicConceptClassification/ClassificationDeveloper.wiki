@@ -1,9 +1,10 @@
 Organized by Sprint number:
 - [Sprint 1](Iteration-Planning#sprint-1)
-- Sprint 2
-- Sprint 3
-- Sprint 4
-- Sprint 5
+- [Sprint 2](Iteration-Planning#sprint-2)
+- [Sprint 3](Iteration-Planning#sprint-3)
+- [Sprint 4](Iteration-Planning#sprint-4)
+- [Sprint 5](Iteration-Planning#sprint-5)
+
 
 ## Sprint 1
 
@@ -41,3 +42,7 @@ R8. As a classifier, I want to be able to search like a general user even while 
 | -     | -           | -               | -               | -             |  -           | - |  
 | -     | -           | -               | -               | -             |  -           | - |  
 
+## Sprint 2
+## Sprint 3
+## Sprint 4
+## Sprint 5
