@@ -19,6 +19,7 @@ Note: If your name is missed or some task you did is not mentioned, please conta
 | Create Release Burndown chart/table  | - |
 | Create Velocity chart/table | - |
 | Create accumulation of story points chart/table | - |
+| Update Story Map(?) to show progress of backlog | - |
 
 
 ## Ending week of January 30, 2015
