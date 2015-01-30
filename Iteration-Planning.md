@@ -1,4 +1,6 @@
-Organized by Sprint number:
+[View Sprints in Progress](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1SdkQFLFDdNYU7kELcr5wgyonEeHq40brLifhMQZZW2Q/edit?usp=sharing) 
+
+Finalized tables are organized by Sprint number:
 - [Sprint 1](Iteration-Planning#sprint-1)
 - [Sprint 2](Iteration-Planning#sprint-2)
 - [Sprint 3](Iteration-Planning#sprint-3)
