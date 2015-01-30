@@ -8,23 +8,27 @@ Organized by Sprint number:
 
 ## Sprint 1
 
+#### Searching
+
+R6. As a general user when viewing the search results, I would like to follow a link to find more information about the item. (edit: search results should show the name of the item, its concept string, and a link to find more information about the item.)
+
+| Task  | Assigned to | Estimated Hours | Estimated Start | Estimated End | Actual Start | Actual End |
+| ---   | ---         | ---             | ---             | ---           | ---          | --- |
+| Create HTML Search Results Page  | -  | -               | -               | -             |  -           | - |  
+| Show URL, name, concept string  | -  | -               | -               | -             |  -           | - |  
+| Create dummy items  | -           | -               | -               | -             |  -           | - |  
+| -     | -           | -               | -               | -             |  -           | - |  
+
+
 R5: As a general user, when searching, I want a list of possible results sorted by relevance.
 
 | Task  | Assigned to | Estimated Hours | Estimated Start | Estimated End | Actual Start | Actual End |
 | ---   | ---         | ---             | ---             | ---           | ---          | --- |
-| -     | -           | -               | -               | -             |  -           | - |  
-| -     | -           | -               | -               | -             |  -           | - |  
-| -     | -           | -               | -               | -             |  -           | - |  
+| Create HTML Search(?) Page  | -  | -               | -               | -             |  -           | - |  
+| Search by relevance | -   | -               | -               | -             |  -           | - |  
 
 
-R6. As a general user when viewing the search results, I would like to follow a link to find more information about the item.
-
-| Task  | Assigned to | Estimated Hours | Estimated Start | Estimated End | Actual Start | Actual End |
-| ---   | ---         | ---             | ---             | ---           | ---          | --- |
-| -     | -           | -               | -               | -             |  -           | - |  
-| -     | -           | -               | -               | -             |  -           | - |  
-| -     | -           | -               | -               | -             |  -           | - |  
-
+#### Logging in
 
 R7. As a classifier, I want to be able to log in.
 
@@ -33,6 +37,8 @@ R7. As a classifier, I want to be able to log in.
 | -     | -           | -               | -               | -             |  -           | - |  
 | -     | -           | -               | -               | -             |  -           | - |  
 | -     | -           | -               | -               | -             |  -           | - |  
+
+#### Logging in and searching
 
 R8. As a classifier, I want to be able to search like a general user even while logged in.
 
