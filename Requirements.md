@@ -36,7 +36,7 @@ Each user story is labeled as either High, Medium, or Low priority as H, M, L. T
 ### Planning
 For each sprint we've given a brief summary of the functionality we plan to release along with the corresponding user stories.
 - Sprint 0 (Jan 30)
-   - Be able to access basic data from our server on a web browser.
+   - Website mockups for our client.
    - User Stories: None
 - Sprint 1 (Feb 13)
    - Functionality: Able to login and search for dummy items from our database.
@@ -54,8 +54,6 @@ For each sprint we've given a brief summary of the functionality we plan to rele
    - Functionality: Searching using the thesaurus to use correct terms. Classifiers can view items not classified so they can classify them. Classifiers can suggest new classification terms. Administrator can update the thesaurus.
    - User Stories: 4, 13, 16, 17, 18, 22, 24
 
-(At the end of each each sprint, need to do an iteration planning. Must show progress in tackling the backlog somehow?)
-  
 ![](https://github.com/BasicConceptClassification/ClassificationDeveloper/blob/master/wiki/story_map.png)
 
 ### Storyboarding
@@ -105,7 +103,7 @@ Below we have mockups of most of the pages created through lumzy (see References
 
 
 ### Resources
-Any useful informational resources or links to other similar products that we reference in the scope of this project. Make sure to include a link and brief description when adding new resources.  
+Any useful informational resources or links to other similar products that we reference in the scope of this project. 
 
 [Basic Concepts Classification](https://sites.google.com/a/ualberta.ca/rick-szostak/research/basic-concepts-classification-web-version-2013): documentation on the Classification scheme used for GLAM objects.  
 [Sample BCC](https://sites.google.com/a/ualberta.ca/rick-szostak/publications/appendix-to-employing-a-synthetic-approach-to-subject-classification-across-glam/archaeology-object-name-list-used-by-the-us-national-parks-service): sample items classified using the Classification.  
