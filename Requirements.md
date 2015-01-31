@@ -83,6 +83,7 @@ Below we have mockups of most of the pages created through lumzy (see References
 **Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below. If a term that the classifier wishes to use is not in the list, they can suggest a new one.  
 [[images/mockups/adding.jpg]]
 
+[Click here to view the high level user interaction diagram](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/requirements/h-l-u-d.jpg)
 
 ### Project Glossary
 **BCC** - Basic Concepts Classification - Also known as the Classification.
