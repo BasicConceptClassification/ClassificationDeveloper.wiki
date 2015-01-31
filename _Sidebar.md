@@ -11,5 +11,6 @@ Table of Contents
 * [Developer Group Notes and To Dos](Important-Group-Things)
     * [Meeting/Sprint/Leader Checklists](Leader-ToDos)
     * [Monitoring Progress](Monitoring)
+    * [Iteration Planning](Iteration-Planning)
     * [Weekly Summaries and To Dos!](Weekly-Summaries)
 * 3rd Party Libraries and Resources
