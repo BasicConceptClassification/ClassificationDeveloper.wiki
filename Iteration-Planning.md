@@ -36,6 +36,11 @@ Each Task has an R# to show which Stories that task relates to, as certain tasks
 | R7: Login Authentication |	1 |	1 |	Yu | 2/10/2015 | 2/13/2015 | - | - | - |
 | R8: Create Classifier Splash Page |	2 |	2 |	Kim |2/8/2015	| 2/10/2015| - | - | - |	
 
+| Totals  | Hours |
+| --- | ---- |
+| Estimated | 25 |
+| Actual | - |
+
 ## Sprint 2
 ## Sprint 3
 ## Sprint 4
