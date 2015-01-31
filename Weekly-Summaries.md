@@ -1,6 +1,15 @@
 Note: If your name is missed or some task you did is not mentioned, please contact the group so we're aware (and can add it in on your behalf.)
 
-## Ending week of February 6, 2015
+## Page Table of Contents
+- [February 13, 2015](Weekly-Summaries#ending-week-of-feb-13)
+- [February 6, 2015](Weekly-Summaries#ending-week-of-feb-6)
+- [January 30, 2015](Weekly-Summaries#ending-week-of-jan-30)
+- [January 23, 2015](Weekly-Summaries#ending-week-of-jan-23)
+- [January 16, 2015](Weekly-Summaries#ending-week-of-jan-16)
+
+## Ending week of Feb 13
+
+## Ending week of Feb 6
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
 | Leader                    | Bronte?              |
@@ -11,24 +20,16 @@ Note: If your name is missed or some task you did is not mentioned, please conta
 | ------------------------- | -------------------- |
 | Requirements Repairs | (Everyone) |
 
-| End of Sprint 1 Task | Who did it? |
-| ---- | ---- |
-| Update Release Plans      | - |
-| Update requirements from client meeting | - |
-| Create iteration burndown of task hours | - |
-| Create Release Burndown chart/table  | - |
-| Create Velocity chart/table | - |
-| Create accumulation of story points chart/table | - |
-| Update Story Map(?) to show progress of backlog | - |
 
 
-## Ending week of January 30, 2015
+## Ending week of Jan 30
 Regular tasks/wiki related items:
 
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
 | Leader                    | Bronte               |
-| Meeting minutes           | Kim |
+| Meeting minutes - recorded | Kim |
+| Meeting minutes - wiki transferred | Bronte |
 | Wiki maintainer           | Kim, Bronte |
 | Transfer Requirements over to wiki | Kim |
 
@@ -49,7 +50,7 @@ This week we also have to review the Requirements documentation of two other gro
 | Find defects for Team 2 | Everyone |
 | Merged findings for Team 2 | Jerry | 
 
-## Ending week of January 23, 2015
+## Ending week of Jan 23
 The main focus was getting a clearer idea about what the client wanted and finish up the first draft of the requirements documentation. While some tasks were started/finished individually, a good chunk of the work was done during meetings to get input from everybody.
 
 #### Requirements Documentation
@@ -76,7 +77,7 @@ The main focus was getting a clearer idea about what the client wanted and finis
 | Set up AWS account        | Brandon              |
 
 
-## Ending week of January 16, 2015
+## Ending week of Jan 16
 Here we were just starting out - deciding on what proposal we would take, meeting as a group for the first time, getting ready for our first meeting with our client.
 
 | Task                      | Who did it?          |
