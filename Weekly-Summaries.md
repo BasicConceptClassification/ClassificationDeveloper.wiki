@@ -44,8 +44,10 @@ This week we also have to review the Requirements documentation of two other gro
 
 | Requirements Review       | Who has done it? |
 | ---- | ---- |
-| Team 1 | Everyone |
-| Team 2 | Everyone |
+| Find defects for Team 1 | Everyone |
+| Merged findings for Team 1 | Brandon |
+| Find defects for Team 2 | Everyone |
+| Merged findings for Team 2 | Jerry | 
 
 ## Ending week of January 23, 2015
 The main focus was getting a clearer idea about what the client wanted and finish up the first draft of the requirements documentation. While some tasks were started/finished individually, a good chunk of the work was done during meetings to get input from everybody.
