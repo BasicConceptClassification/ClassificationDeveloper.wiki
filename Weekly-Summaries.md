@@ -9,12 +9,29 @@ Note: If your name is missed or some task you did is not mentioned, please conta
 
 ## Ending week of Feb 13
 
+End of Sprint 1 Tasks.
+
+| End of Sprint 1 Task | Who did it? |
+| ---- | ---- |
+| Update Release Plans      | - |
+| Update requirements from client meeting | - |
+| Create iteration burndown of task hours | - |
+| Create Release Burndown chart/table  | - |
+| Create Velocity chart/table | - |
+| Create accumulation of story points chart/table | - |
+| Update Story Map(?) to show progress of backlog | - |
+
 ## Ending week of Feb 6
+
+Regular Tasks.
+
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
 | Leader                    | Bronte?              |
 | Meeting minutes           | - |
-| Wiki maintainer           | Kim |
+| Wiki maintainer           | Kim? |
+
+Special task: repair requirements.
 
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
@@ -31,7 +48,7 @@ Regular tasks/wiki related items:
 | Meeting minutes - recorded | Kim |
 | Meeting minutes - wiki transferred | Bronte |
 | Wiki maintainer           | Kim, Bronte |
-| Transfer Requirements over to wiki | Kim |
+| Transfer Requirements over to wiki | Kim, Bronte |
 
 With Sprint 0 ending, here are the tasks that need to be completed by Friday, January 30, 2015 at 23:59. Some of these tasks can be done by certain people or just done as a group.
 
