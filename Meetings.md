@@ -20,5 +20,5 @@ Listed by date, with the oldest at the bottom. Each meeting has its own page wit
 
 ### Sample
 Use the following for a template:
-* [Sample meeting](Meeting-Sample)
+* [Outline](Meeting-Outline)
 
