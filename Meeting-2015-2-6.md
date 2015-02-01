@@ -17,6 +17,8 @@
 **Main recorder**:
 
 ### Agenda
+- check up on how everyone is doing
+- go over repairs with TA
 
 ### Minutes
 
