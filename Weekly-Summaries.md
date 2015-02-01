@@ -23,7 +23,7 @@ End of Sprint 1 Tasks.
 
 ## Ending week of Feb 6th
 
-Regular Tasks.
+Management Tasks.
 
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
@@ -31,11 +31,13 @@ Regular Tasks.
 | Meeting minutes           | - |
 | Wiki maintainer           | Kim? |
 
-Special task: repair requirements.
+This week we have to report to two other groups do a review of the requirements with them. The same occurs for our group and by Wednesday, Feb 3, at 23:59, we must have our requirements documentation updated with our repairs.
 
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
-| Requirements Repairs | (Everyone) |
+| Print off reviews for other teams | - |
+| Review our repairs | (Everyone) |
+| Update Requirements with repairs | - |
 
 
 
