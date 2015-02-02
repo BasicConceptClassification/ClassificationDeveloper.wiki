@@ -8,7 +8,7 @@
 ### General
 **Purpose**: Extra Developer Meeting
 
-**Date and Time**: February 2, 2015, CSC 3-50 at 11:00. 
+**Date and Time**: February 3, 2015, CSC 3-50 at 11:00. 
 
 **Meeting Time:**
 
