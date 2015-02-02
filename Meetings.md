@@ -10,7 +10,7 @@ Listed by date, with the oldest at the bottom. Each meeting has its own page wit
 * [_February 13, 2015 (Bi-Weekly Client Meeting)_](Meeting-2015-2-13)
 * [_February 12, 2015 (Extra Developer Meeting)_](Meeting-2015-2-12)
 * [_February 6, 2015 (Bi-Weekly Developer Meeting)_](Meeting-2015-2-6)
-* [_February 2, 2015 (Extra Developer Meeting)_](Meeting-2015-2-2)
+* [_February 3, 2015 (Extra Developer Meeting)_](Meeting-2015-2-3)
 * **End of Sprint 0**
 * [January 30, 2015 (Client Meeting)](Meeting-2015-1-30)
 * [January 23, 2015 (Developer Meeting)](Meeting-2015-1-23)
