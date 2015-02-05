@@ -1,4 +1,4 @@
-TO view the most current version, 
+To view the most current version, 
 [click here.](https://docs.google.com/a/ualberta.ca/document/d/1ukf7C3I1fp7YN2mwvbXvLp4cglpzJWSX1PBGZFMcEGI/edit?usp=sharing)
 Otherwise, this page will be updated at the very least at the end of each sprint, ideally once a week at the end of a week or more often.
 
@@ -63,28 +63,38 @@ For each sprint we've given a brief summary of the functionality we plan to rele
 ### Storyboarding
 Below we have mockups of most of the pages created through lumzy (see References). Order of pages will go from a general user, to a classifier and finally to an administrator. If a link or menu item is in brackets, that means it will only appear if the current User has permission (classifier, administrator). 
 
-**Splash/Home page**. Any user can learn more about BCC and how it's used or they can view the current terms in the BCC. They can also search straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.  
+**Home/General Splash page**. Any user can learn more about the BCC and how it’s used or they can view the current terms in the BCC by clicking on “Learn More” or “The Classification”. They can also search using straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.
+
 [[images/mockups/splash_page.jpg]]
 
-**Searching Aid (Name undecided)**. Any user can search from the search bar, or they can go to a special page that will help them search through the BCC. Users will be able to add any term they want from BCC below or remove a term from the search bar. The order of terms will generate different results, so Users can also Swap the order of the terms. By using a combination of terms, they can search for GLAM objects.  
+_About the Top Menu Bar_: The contents will change depending on whether the user is not logged in (General User) or is as a Classifier or an Administrator. The General User’s Menu items are shown in this mockup currently. 
+- ‘Home’ will take the user group to their particular home page. 
+- ‘Search’ will take the current user to a page where you can just search. 
+- ‘The Classification’ will take the current user to a page where they can view just the Classification Scheme. 
+- ‘Help/About’ - will take the current user to a page that goes into more information about the Classification Scheme, what BCC is in more detail, and how to use this site.
+- ‘Login’ takes the current user to the login page where a Classifier or Administrator can log into their own account.
+- ‘Add’ (not shown here) is for a Classifier which allows them to add a new GLAM object to be classified.
+
+
+**Searching Aid (Name undecided)**. This page allows the current user to just search. This page will also have more text about how to search than the splash page, but less than the ‘Help/About’ page, which is not explained here currently. The current user will be able to add any term they want from BCC below or remove a term from the search bar. The order of terms will generate different results, so the current user can also Swap the order of the terms.
 [[images/mockups/search_aid.jpg]]
 
-**Search Results**. Sorted by relevance - of most terms that match the search. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item.  
+**Search Results**. Sorted by relevance - of most terms that match the search. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item.  You can also start a new search here.
 [[images/mockups/search_res.jpg]]
 
 **The Classification**. Any User can access this page and see the current terms in the Classification. If the User is a Classifier then they can suggest a term from this page.  
-[[images/mockups/bcc.jpg]]
+[[images/mockups/the_classification.jpg]]
 
-**Contact Us**. Contact information. 
+**Contact Us**. Contact information. Can email for reasons such as requesting an account to start classifying your GLAM objects.
 [[images/mockups/contact_us.jpg]]
 
-**Log in/Out**. The login screen is below, and if you hit the log out button, you go back to the splash page. Once a Classifier logs in, they go to their own splash page.  
+**Login**. Login page. Forgot username/password will take you to the Contact Us page where you can contact the administrator for your username/password. A sucessful login will take the classifier to the Classifier Splash Page.  
 [[images/mockups/login.jpg]]
 
-**Classifier Splash Page**. Classifiers can search straight from this page just like the General User's splash Home page. In addition, they can classify GLAM objects from the list below that have not been classified yet, or they can add their own GLAM object and classify that.   
-[[images/mockups/classification_splash.jpg]]
+**Classifier Splash Page**. Classifiers can search straight from this page just like the General User's splash Home page. In addition, they can classify GLAM objects from the list below that have not been classified yet, or they can add their own GLAM object and classify them. They can also view recently added terms and their recently classified items.   
+[[images/mockups/classifier_splash.jpg]]
 
-**Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below. If a term that the classifier wishes to use is not in the list, they can suggest a new one.  
+**Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below and given a URL so when the GLAM object is searched, a user can follow the URL to find more information on the GLAM object. If a term that the classifier wishes to use is not in the list, they can suggest a new one.
 [[images/mockups/adding.jpg]]
 
 [Click here to view the high level user interaction diagram](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/requirements/h-l-u-d.jpg)
