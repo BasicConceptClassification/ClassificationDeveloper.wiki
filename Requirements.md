@@ -1,3 +1,7 @@
+TO view the most current version, 
+[click here.](https://docs.google.com/a/ualberta.ca/document/d/1ukf7C3I1fp7YN2mwvbXvLp4cglpzJWSX1PBGZFMcEGI/edit?usp=sharing)
+Otherwise, this page will be updated at the very least at the end of each sprint, ideally once a week at the end of a week or more often.
+
 ## Requirements for The Basic Concept Classification
 
 ### Project Overview
