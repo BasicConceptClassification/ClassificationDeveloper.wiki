@@ -27,19 +27,18 @@ Management Tasks.
 
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
-| Leader                    | Bronte?              |
+| Leader                    | Bronte              |
 | Meeting minutes           | - |
-| Wiki maintainer           | Kim? |
+| Wiki maintainer           | Bronte, Kim? |
 
-This week we have to report to two other groups do a review of the requirements with them. The same occurs for our group and by Wednesday, Feb 3, at 23:59, we must have our requirements documentation updated with our repairs.
+This week we have to report to two other groups do a review of the requirements with them. The same occurs for our group and by Wednesday, Feb 4, at 23:59, we must have our requirements documentation updated with our repairs.
 
-| Task                      | Assigned to          |
+| Task                      | Completed/Assigned to |
 | ------------------------- | -------------------- |
-| Print off reviews for other teams | - |
-| Review our repairs | (Everyone) |
-| Update Requirements with repairs | - |
-
-
+| Print off reviews for other teams | Brandon |
+| Review our repairs                | Everyone |
+| Update Requirements with repairs  | Everyone |
+| Transferred Google Sheet Notes to PDF Annotations | Jerry |
 
 ## Ending week of Jan 30th
 Regular tasks/wiki related items:
