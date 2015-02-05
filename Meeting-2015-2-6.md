@@ -17,7 +17,13 @@
 **Main recorder**:
 
 ### Agenda
-- check up on how everyone is doing
+- stand-up: check up on how everyone is doing
+- what to expect by next week Thursday
+    - charts
+    - story break ups
+- tasks vs stories on issue tracker
+- reminder to sign off after each work "day"
+- search results w/o searching?
 - go over repairs with TA
 
 ### Minutes
