@@ -10,14 +10,14 @@ Looking for all the important end of sprint items? Look not much further!
 - [Requirements](Requirements)
 - [Monitoring: Velocity, Accumulation, burndown, etc](Monitoring)
 - [Architecture Document](Architecture)
-- [Acceptance Test Document](Acceptance-Test)
+- [Acceptance Test Document](Acceptance-Tests)
 
 ## Recent Meeting Notes
 Quick links for the most recent meetings.
 
+- [February 3rd](Meeting-2015-2-6)
 - [February 3rd](Meeting-2015-2-3)
 - [January 30th](Meeting-2015-1-30)
 - [January 23rd](Meeting-2015-1-23)  
-- [January 22nd](Meeting-2015-1-22) 
-- [January 20th](Meeting-2015-1-20)  
+- [January 22nd](Meeting-2015-1-22)
  
