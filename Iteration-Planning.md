@@ -14,7 +14,6 @@ User stories for reference:
 - R6: As a general user when viewing the search results, I would like to follow a link to find more information about the item. (should include name and concept string?)
 - R5: As a general user, when searching, I want a list of possible results sorted by relevance.
 - R7: As a classifier, I want to be able to log in.
-- R8: As a classifier, I want to be able to search like a general user even while logged in.
 
 Each Task has an R# to show which Stories that task relates to, as certain tasks will help complete more than one story for this sprint.
 
@@ -22,7 +21,7 @@ Each Task has an R# to show which Stories that task relates to, as certain tasks
 | ---- | ---- | ---- | ----- | ----- | ----- | ----- | ----- | ----- | ---- |
 | R5,6 Create Master Page for General User | 2 |	2 |	Jerry |	2/3/2015 | 2/4/2015 | - | - | - |
 | R7,8: Modify Master Page for Classifier |	2 |	2 |	Jerry |	2/3/2015 | 2/4/2015 | - | - | - |
-| R5,6,7,8: CSS to roughly match mockups |	2 |	2 |	Kim	| 2/4/2015 | 2/9/2015 |	- | - | - |
+| R5,6,7: CSS to roughly match mockups |	2 |	2 |	Kim	| 2/4/2015 | 2/9/2015 |	- | - | - |
 | R5,6: Look into DB - RDF triples, querying w/ SPARQL | 2 | 2 | Bronte | 2/5/2015 |2/7/2015 | - | - | - |
 | R5,6: Design GLAM object Classes (from RDFs)?	| 2 |	2 | Brandon  | 2/5/2015 | 2/7/2015 | - | - | - |
 | R5,6: Create dummy GLAM objects | 1 | 1 | Bronte	| 2/5/2015 | 2/7/2015 | - | - | - |
@@ -34,7 +33,7 @@ Each Task has an R# to show which Stories that task relates to, as certain tasks
 | R7: Design Classes for user |	1 |	1 |	Brandon |	2/10/2015 |	2/12/2015 | - | - | - |
 | R7: Create dummy classifier users |	1 |	1 |	Bronte |	2/10/2015 |	2/12/2015 | - | - | - |
 | R7: Login Authentication |	1 |	1 |	Yu | 2/10/2015 | 2/13/2015 | - | - | - |
-| R8: Create Classifier Splash Page |	2 |	2 |	Kim |2/8/2015	| 2/10/2015| - | - | - |	
+| R7: Create Classifier Splash Page |	2 |	2 |	Kim |2/8/2015	| 2/10/2015| - | - | - |	
 
 | Totals  | Hours |
 | --- | ---- |
