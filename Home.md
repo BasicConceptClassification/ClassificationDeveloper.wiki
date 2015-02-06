@@ -8,6 +8,9 @@ Looking for all the important end of sprint items? Look not much further!
 - [Meeting Minutes](Meetings)
 - [Misc Tasks and Weekly Summaries](Weekly-Summaries)
 - [Requirements](Requirements)
+- [Monitoring: Velocity, Accumulation, burndown, etc](Monitoring)
+- [Architecture Document](Architecture)
+- [Acceptance Test Document](Acceptance-Test)
 
 ## Recent Meeting Notes
 Quick links for the most recent meetings.
