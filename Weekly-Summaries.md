@@ -28,7 +28,7 @@ Management Tasks.
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
 | Leader                    | Bronte              |
-| Meeting minutes           | - |
+| Meeting minutes           | Kim |
 | Wiki maintainer           | Bronte, Kim? |
 
 This week we have to report to two other groups do a review of the requirements with them. The same occurs for our group and by Wednesday, Feb 4, at 23:59, we must have our requirements documentation updated with our repairs.
