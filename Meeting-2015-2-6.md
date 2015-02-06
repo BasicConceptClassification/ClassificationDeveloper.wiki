@@ -24,6 +24,8 @@
 - tasks vs stories on issue tracker
 - reminder to sign off after each work "day"
 - search results w/o searching?
+    - won't be able to fully complete, if just spewing stuff from the db, since the actual relevance part isn't finished.
+    - replacement user story 8?
 - go over repairs with TA
 
 ### Minutes
