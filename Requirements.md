@@ -58,7 +58,9 @@ For each sprint we've given a brief summary of the functionality we plan to rele
    - Functionality: Searching using the thesaurus to use correct terms. Classifiers can view items not classified so they can classify them. Classifiers can suggest new classification terms. Administrator can update the thesaurus.
    - User Stories: 4, 13, 16, 17, 18, 22, 24
 
-![](https://github.com/BasicConceptClassification/ClassificationDeveloper/blob/master/wiki/story_map.png)
+[[images/requirements/story_map.PNG]]
+
+[Click here to view the full sized story map](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/requirements/story_map.PNG)
 
 ### Storyboarding
 Below we have mockups of most of the pages created through lumzy (see References). Order of pages will go from a general user, to a classifier and finally to an administrator. If a link or menu item is in brackets, that means it will only appear if the current User has permission (classifier, administrator). 
@@ -97,7 +99,7 @@ _About the Top Menu Bar_: The contents will change depending on whether the user
 **Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below and given a URL so when the GLAM object is searched, a user can follow the URL to find more information on the GLAM object. If a term that the classifier wishes to use is not in the list, they can suggest a new one.
 [[images/mockups/adding.jpg]]
 
-[Click here to view the high level user interaction diagram](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/requirements/h-l-u-d.jpg)
+[Click here to view the high level user interaction diagram](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/requirements/h-l-u-d.png)
 
 ### Project Glossary
 **BCC** - Basic Concepts Classification - Also known as the Classification.
