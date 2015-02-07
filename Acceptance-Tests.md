@@ -1,3 +1,6 @@
+[View most up-to-date version.](https://docs.google.com/a/ualberta.ca/document/d/1cv7ElIwbUjv3Y5witqcd0vr7Wjk2WdewEtjlQ-PKnkE/edit?usp=sharing)
+This page will be updated at the very least at the end of a sprint, otherwise as each user story gets completed.
+
 ## Table of Contents
 - [Installation](Acceptance-Tests#installation)
 - [Tests](Acceptance-Tests#tests)
