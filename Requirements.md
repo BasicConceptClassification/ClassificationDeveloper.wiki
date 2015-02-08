@@ -69,9 +69,6 @@ For each sprint we've given a brief summary of the functionality we plan to rele
 Below we have mockups of most of the pages created through lumzy (see References). Order of pages will go from a general user, to a classifier and finally to an administrator. If a link or menu item is in brackets, that means it will only appear if the current User has permission (classifier, administrator). 
 
 **Home/General Splash page**. Any user can learn more about the BCC and how it’s used or they can view the current terms in the BCC by clicking on “Learn More” or “The Classification”. They can also search using straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.
-
-[[images/mockups/splash_page.jpg]]
-
 _About the Top Menu Bar_: The contents will change depending on whether the user is not logged in (General User) or is as a Classifier or an Administrator. The General User’s Menu items are shown in this mockup currently. 
 - ‘Home’ will take the user group to their particular home page. 
 - ‘Search’ will take the current user to a page where you can just search. 
@@ -79,7 +76,7 @@ _About the Top Menu Bar_: The contents will change depending on whether the user
 - ‘Help/About’ - will take the current user to a page that goes into more information about the Classification Scheme, what BCC is in more detail, and how to use this site.
 - ‘Login’ takes the current user to the login page where a Classifier or Administrator can log into their own account.
 - ‘Add’ (not shown here) is for a Classifier which allows them to add a new GLAM object to be classified.
-
+[[images/mockups/splash_page.jpg]]
 
 **Searching Aid (Name undecided)**. This page allows the current user to just search. This page will also have more text about how to search than the splash page, but less than the ‘Help/About’ page, which is not explained here currently. The current user will be able to add any term they want from BCC below or remove a term from the search bar. The order of terms will generate different results, so the current user can also Swap the order of the terms.
 [[images/mockups/search_aid.jpg]]
