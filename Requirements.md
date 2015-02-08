@@ -11,40 +11,43 @@ Galleries, Libraries, Archives and Museums (GLAMs) around the world have databas
 ### Product Backlog  
 Each user story is labeled as either High, Medium, or Low priority as H, M, L. These priority labels are then followed by the User Stories' Effort Estimate (1 point = 1 working day).  
 
-1. **H**: _3_: As a general user, I want to use my web browser to search for items that can be found in art galleries, libraries, archives and museums on one website.
-2. **H**: _1_: As a general user, I want to be able to search without needing to be logged in.
-3. **H**: _2_: As a general user, I want to be able to search for items by provided terms.
+1. **H**: _3_: As a general user, I want to use the website’s search bar to search for items that can be found in art galleries, libraries, archives and museums on one website.
+2. **H**: _1_: As a user, I want to be able to search regardless of the type of user I am.
+3. **H**: _2_: As a general user, I want to be able to search for items by the terms provided by the administrator.
 4. **L**: _2_: As a general user, I want to use a thesaurus when searching so that I can find the correct term to make my search more accurate.
-5. **M**: _1_: As a general user, when searching, I want a list of possible results sorted by relevance.
-6. **M**: _1_: As a general user when viewing the search results, I would like to follow a link to find more information about the item.
+5. **M**: _1_: As a general user, when searching, I want a list of possible results sorted by relevance, that is items with the most number of matching relevant terms (in the correct order) and the least number of irrelevant terms are displayed first.
+6. **M**: _1_: As a general user when viewing the search results, I would like to follow a link to the GLAM’s site of the particular item to find more information about the item.
 7. **H**: _1_: As a classifier, I want to be able to log in.
-8. **H**: _1_: As a classifier, I want to be able to search like a general user even while logged in.
-9. **H**: _3_: As a classifier, I want to classify items found in art galleries, libraries, archives and museums using one website.
-10. **H**: _2_: As a classifier, I want to be able to classify items using one classification scheme.
+8. **H**: _1_: [Deleted. Remaining blank until replaced by another story or ready to renumber the rest of the stories]
+9. **H**: _3_: As a classifier, I want to classify the items found in my art gallery, library, archive or museum using one website.
+10. **H**: _2_: As a classifier, I want to be able to classify items using the classification scheme defined by administrator.
 11. **M**: _1_: As a classifier, I want to be able to classify items using terms from a collection of allowed terms.
-12. **H**: _1_: As a classifier, I want to add new items from art galleries, libraries, archives and museums to the website so they can be classified.
+12. **H**: _1_: As a classifier, I want to add my new items from my art gallery, library, archive or museum to the website so they can be classified.
 13. **L**: _1_: As a classifier, I want to suggest new terms to be used when classifying.
-14. **L**: _1_: As a classifier, when adding a new item it does not have to be classified.
-15. **M**: _2_: As an administrator of the website, I want to use my web browser to manage the terms used when classifying items.
+14. **L**: _1_: As a classifier, I want to be able to add an item without classifying it so that I can access and classify it later through my personal list of items.
+15. **M**: _2_: As an administrator of the website, I want to use the website to add, delete, and order the terms used when classifying items.
 16. **L**: _1_: As an administrator, I want to approve new terms that a classifier may suggest to use when classifying an item.
 17. **L**: _1_: As an administrator, I want to reject new terms that a classifier may suggest.
-18. **L**: _2_: An an administrator, I want to update the thesaurus by a click of a button on the website which will go to our sources and add/update to our thesaurus..
-19. **M**: _1_: As an administer, I want to be able to remove an item from the website.
-20. **H**: _1_: As an administer, I want to create new accounts for classifiers to log in to.
-21. **L**: _1_: As a want to be classifier, I want to be able to contact the administer easily to get access to classify items.
-22. **L**: _1_: As a classifier, I want to chose to add new items to classify or classify items that need to be classified.
-23. **H**: _2_: As a general user, I want to swap the search terms around to get different search results.
-24. **L**: _1_: As a classifer when I am suggesting a new term, I want to include a reason as to why the suggested term should be added to the Classification.
+18. **L**: _2_: An an administrator, I want to update the thesaurus by a click of a button on the website which will go to our sources and add/update to the thesaurus.
+19. **M**: _1_: As an administrator, I want to be able to remove an item from the website.
+20. **H**: _1_: As an administrator, I want to create new accounts for classifiers to log in to.
+21. **L**: _1_: As a want to be classifier, I want to be able to contact the administrator by email to get access to classify items.
+22. **L**: _1_: As a classifier, I want to choose to add new items to classify or classify my previously added items that still need to be classified.
+23. **H**: _2_: As a general user, I want to change the order of my search terms to get different search results.
+24. **L**: _1_: As a classifier when I am suggesting a new term, I want to include a reason as to why the suggested term should be added to the Classification.
+25. **M**: _1_: As a classifier, I want to be able to access items that I have added and/or classified in the past.
+26. **L**: _1_: As a classifier, I want to be able to see a list of recently added, deleted, or modified allowed terms.
 
 
 ### Planning
 For each sprint we've given a brief summary of the functionality we plan to release along with the corresponding user stories.
 - Sprint 0 (Jan 30)
-   - Website mockups for our client.
+   - Functionality: home/splash page can be viewed from the server.
+   - Mockups for all webpages.
    - User Stories: None
 - Sprint 1 (Feb 13)
    - Functionality: Able to login and search for dummy items from our database.
-   - User Stories: 5, 6, 7, 8
+   - User Stories: 5, 6, 7
 - Sprint 2 (Feb 27)
    - Functionality: Be able to search by terms only in the classification. Administrator can create and delete accounts of classifiers.
    - User Stories: 1, 2, 3, 20, 23
@@ -52,11 +55,11 @@ For each sprint we've given a brief summary of the functionality we plan to rele
    - Functionality: Classifiers are able to add and classify by controlled vocabulary to the database. Administrator is able to browse the controlled vocabulary.
    - User Stories: 9, 10, 11, 12, 15 (partial)
 - Sprint 4 (Mar 27)
-   - Functionality: Classifiers can add new items to the database that are not yet classified. Normal users can send a request to have an account to classify items as well.
-   - User Stories: 14, 15 (finish), 19, 21
+   - Functionality: Classifiers can add new items to the database that are not yet classified. Normal users can send a request to have an account to classify items as well. Administrator can delete items that classifiers have added and can modify the terms in the controlled vocabulary.
+   - User Stories: 14, 15 (finish), 19, 21, 26
 - Sprint 5 (Apr 10)
    - Functionality: Searching using the thesaurus to use correct terms. Classifiers can view items not classified so they can classify them. Classifiers can suggest new classification terms. Administrator can update the thesaurus.
-   - User Stories: 4, 13, 16, 17, 18, 22, 24
+   - User Stories: 4, 13, 16, 17, 18, 22, 24, 25
 
 [[images/requirements/story_map.PNG]]
 
