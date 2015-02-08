@@ -18,7 +18,7 @@ Each user story is labeled as either High, Medium, or Low priority as H, M, L. T
 5. **M**: _1_: As a general user, when searching, I want a list of possible results sorted by relevance, that is items with the most number of matching relevant terms (in the correct order) and the least number of irrelevant terms are displayed first.
 6. **M**: _1_: As a general user when viewing the search results, I would like to follow a link to the GLAM’s site of the particular item to find more information about the item.
 7. **H**: _1_: As a classifier, I want to be able to log in.
-8. **H**: _1_: [Deleted. Remaining blank until replaced by another story or ready to renumber the rest of the stories]
+8. [Deleted. Remaining blank until replaced by another story or ready to renumber the rest of the stories]
 9. **H**: _3_: As a classifier, I want to classify the items found in my art gallery, library, archive or museum using one website.
 10. **H**: _2_: As a classifier, I want to be able to classify items using the classification scheme defined by administrator.
 11. **M**: _1_: As a classifier, I want to be able to classify items using terms from a collection of allowed terms.
