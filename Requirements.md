@@ -78,10 +78,10 @@ _About the Top Menu Bar_: The contents will change depending on whether the user
 - ‘Add’ (not shown here) is for a Classifier which allows them to add a new GLAM object to be classified.
 [[images/mockups/splash_page.jpg]]
 
-**Searching Aid (Name undecided)**. This page allows the current user to just search. This page will also have more text about how to search than the splash page, but less than the ‘Help/About’ page, which is not explained here currently. The current user will be able to add any term they want from BCC below or remove a term from the search bar. The order of terms will generate different results, so the current user can also Swap the order of the terms.
+**Search (Aid) (Name undecided)**. This page allows the current user to just search. This page will also have more text about how to search than the splash page, but less than the ‘Help/About’ page, which is not explained here currently. The current user will be able to add any term they want from BCC below or remove a term from the search bar. The order of terms will generate different results, so the current user can also Swap the order of the terms.
 [[images/mockups/search_aid.jpg]]
 
-**Search Results**. Sorted by relevance - of most terms that match the search. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item.  You can also start a new search here.
+**Search Results**. Sorted by relevance. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item. You can also start a new search here.
 [[images/mockups/search_res.jpg]]
 
 **The Classification**. Any User can access this page and see the current terms in the Classification. If the User is a Classifier then they can suggest a term from this page.  
@@ -90,10 +90,10 @@ _About the Top Menu Bar_: The contents will change depending on whether the user
 **Contact Us**. Contact information. Can email for reasons such as requesting an account to start classifying your GLAM objects.
 [[images/mockups/contact_us.jpg]]
 
-**Login**. Login page. Forgot username/password will take you to the Contact Us page where you can contact the administrator for your username/password. A sucessful login will take the classifier to the Classifier Splash Page.  
+**Login**. Generic Login page. Forgot username/password will take you to the Contact Us page where you can contact the administrator for your username/password. A sucessful login will take the classifier to the Classifier Splash Page.  
 [[images/mockups/login.jpg]]
 
-**Classifier Splash Page**. Classifiers can search straight from this page just like the General User's splash Home page. In addition, they can classify GLAM objects from the list below that have not been classified yet, or they can add their own GLAM object and classify them. They can also view recently added terms and their recently classified items.   
+**Classifier Splash Page**. Classifiers can search straight from this page just like the General User's splash Home page. In addition, they can classify GLAM objects from the list below that have not been classified yet, or they can add their own GLAM object and classify them. They can also view recently added terms and their recently classified items.    
 [[images/mockups/classifier_splash.jpg]]
 
 **Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below and given a URL so when the GLAM object is searched, a user can follow the URL to find more information on the GLAM object. If a term that the classifier wishes to use is not in the list, they can suggest a new one.
@@ -102,9 +102,13 @@ _About the Top Menu Bar_: The contents will change depending on whether the user
 [Click here to view the high level user interaction diagram](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/requirements/h-l-u-d.png)
 
 ### Project Glossary
-**BCC** - Basic Concepts Classification - Also known as the Classification.
+**Adding and Classifying Objects** - _Adding_ an object means to add a GLAM object to the central database in order to be classified in the future. _Classifying_ an object means to add a concept string to an item so it can be searched easily.  
+
+**BCC/Basic Concepts Classification** - Basic Concepts Classification - Also known as the Classification.
 
 **Classify**: An action in which a Classifier can do to attach/label terms to a GLAM object. 
+
+**Classification Scheme** - see "Controlled vocabulary".  
 
 **Classifiers**: Curators, librarians, archivers and others who have permission to classify GLAM objects by preset terms.
 
