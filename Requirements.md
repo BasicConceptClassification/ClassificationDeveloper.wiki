@@ -68,7 +68,7 @@ For each sprint we've given a brief summary of the functionality we plan to rele
 ### Storyboarding
 Below we have mockups of most of the pages created through lumzy (see References). Order of pages will go from a general user, to a classifier and finally to an administrator. If a link or menu item is in brackets, that means it will only appear if the current User has permission (classifier, administrator). 
 
-**Home/General Splash page**. Any user can learn more about the BCC and how it’s used or they can view the current terms in the BCC by clicking on “Learn More” or “The Classification”. They can also search using straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.
+**Home/General Splash page**. Any user can learn more about the BCC and how it’s used or they can view the current terms in the BCC by clicking on “Learn More” or “The Classification”. They can also search using straight from the main page. Any curators or other types of users who have permission to log into the website can access the login page as well.  
 _About the Top Menu Bar_: The contents will change depending on whether the user is not logged in (General User) or is as a Classifier or an Administrator. The General User’s Menu items are shown in this mockup currently. 
 - ‘Home’ will take the user group to their particular home page. 
 - ‘Search’ will take the current user to a page where you can just search. 
