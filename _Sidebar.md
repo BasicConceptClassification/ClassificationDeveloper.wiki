@@ -1,6 +1,6 @@
 Table of Contents
 * [Home](Home)
-* [Requirements - initial drafting](Requirements) 
+* [Requirements](Requirements) 
     * [User Stories](Requirements#product-backlog)
     * [Release Plan](Requirements#planning)
     * [Mockups and Storyboard](Requirements#storyboarding)
