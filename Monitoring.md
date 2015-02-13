@@ -17,7 +17,7 @@ In addition you can also view the [weekly summaries](Weekly-Summaries) for other
 [[images/monitoring/BurndownChart_sprint1.jpg]]
 
 ## Iteration Burndown of Task Hours 
-[insert chart]
+[[images/monitoring/IterationBurndown.jpg]]
 
 #### Sprint 1
 #### Sprint 2
