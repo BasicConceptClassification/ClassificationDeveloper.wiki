@@ -8,13 +8,13 @@ On this page we will keep track of how we make progress in our project. Here are
 In addition you can also view the [weekly summaries](Weekly-Summaries) for other tasks that were assigned and completed for each week.
 
 ## Velocity of Story Points
-[insert chart]
+[[images/monitoring/Velocity_Sprint1.jpg]]
 
 ## Accumulation of Story Points
-[insert chart]
+[[images/monitoring/AccumulationChart_Sprint1.jpg]]
 
 ## Release Burndown Chart of Story Points
-[insert chart]
+[[images/monitoring/BurndownChart_sprint1.jpg]]
 
 ## Iteration Burndown of Task Hours 
 [insert chart]

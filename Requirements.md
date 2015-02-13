@@ -37,6 +37,7 @@ Each user story is labeled as either High, Medium, or Low priority as H, M, L. T
 24. **L**: _1_: As a classifier when I am suggesting a new term, I want to include a reason as to why the suggested term should be added to the Classification.
 25. **M**: _1_: As a classifier, I want to be able to access items that I have added and/or classified in the past.
 26. **L**: _1_: As a classifier, I want to be able to see a list of recently added, deleted, or modified allowed terms.
+27. **M**: _1_: As an administrator, I want to be able to edit the written content on the contact us, help/about, home, and search pages using an interactible page exclusive to me.
 
 
 ### Planning
@@ -47,10 +48,10 @@ For each sprint we've given a brief summary of the functionality we plan to rele
    - User Stories: None
 - Sprint 1 (Feb 13)
    - Functionality: Able to login and search for dummy items from our database.
-   - User Stories: 5, 6, 7
+   - User Stories: 5, 6
 - Sprint 2 (Feb 27)
    - Functionality: Be able to search by terms only in the classification. Administrator can create and delete accounts of classifiers.
-   - User Stories: 1, 2, 3, 20, 23
+   - User Stories: 1, 2, 3, 7, 20, 23
 - Sprint 3 (Mar 13)
    - Functionality: Classifiers are able to add and classify by controlled vocabulary to the database. Administrator is able to browse the controlled vocabulary.
    - User Stories: 9, 10, 11, 12, 15 (partial)
@@ -58,8 +59,8 @@ For each sprint we've given a brief summary of the functionality we plan to rele
    - Functionality: Classifiers can add new items to the database that are not yet classified. Normal users can send a request to have an account to classify items as well. Administrator can delete items that classifiers have added and can modify the terms in the controlled vocabulary.
    - User Stories: 14, 15 (finish), 19, 21, 26
 - Sprint 5 (Apr 10)
-   - Functionality: Searching using the thesaurus to use correct terms. Classifiers can view items not classified so they can classify them. Classifiers can suggest new classification terms. Administrator can update the thesaurus.
-   - User Stories: 4, 13, 16, 17, 18, 22, 24, 25
+   - Functionality: Searching using the thesaurus to use correct terms. Classifiers can view items not classified so they can classify them. Classifiers can suggest new classification terms. Administrator can update the thesaurus. Administrator can easily edit the written content on pages.
+   - User Stories: 4, 13, 16, 17, 18, 22, 24, 25, 27
 
 [[images/requirements/story_map.PNG]]
 
