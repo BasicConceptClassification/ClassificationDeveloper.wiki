@@ -15,11 +15,13 @@ End of Sprint 1 Tasks.
 | ---- | ---- |
 | Update Release Plans      | - |
 | Update requirements from client meeting | - |
-| Create iteration burndown of task hours | - |
-| Create Release Burndown chart/table  | - |
-| Create Velocity chart/table | - |
-| Create accumulation of story points chart/table | - |
+| Create iteration burndown of task hours | Bronte? |
+| Create Release Burndown chart/table  | Bronte? |
+| Create Velocity chart/table | Bronte? |
+| Create accumulation of story points chart/table | Bronte? |
 | Update Story Map(?) to show progress of backlog | - |
+| Architecture diagrams | Brandon? |
+| Acceptance Tests | - |
 
 ## Ending week of Feb 6th
 
