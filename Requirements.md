@@ -51,7 +51,7 @@ For each sprint we've given a brief summary of the functionality we plan to rele
    - User Stories: 5, 6
 - Sprint 2 (Feb 27)
    - Functionality: Be able to search by terms only in the classification. Administrator can create and delete accounts of classifiers.
-   - User Stories: 1, 2, 3, 20, 23, 7
+   - User Stories: 1, 2, 3, 7, 20, 23
 - Sprint 3 (Mar 13)
    - Functionality: Classifiers are able to add and classify by controlled vocabulary to the database. Administrator is able to browse the controlled vocabulary.
    - User Stories: 9, 10, 11, 12, 15 (partial)
