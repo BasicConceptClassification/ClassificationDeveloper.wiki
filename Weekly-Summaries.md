@@ -1,6 +1,8 @@
 Note: If your name is missed or some task you did is not mentioned, please contact the group so we're aware (and can add it in on your behalf.)
 
 ## Page Table of Contents
+- [February 27, 2015](Weekly-Summaries#ending-week-of-feb-27th)
+- [February 20, 2015](Weekly-Summaries#ending-week-of-feb-20th)
 - [February 13, 2015](Weekly-Summaries#ending-week-of-feb-13th)
 - [February 6, 2015](Weekly-Summaries#ending-week-of-feb-6th)
 - [January 30, 2015](Weekly-Summaries#ending-week-of-jan-30th)
@@ -10,7 +12,7 @@ Note: If your name is missed or some task you did is not mentioned, please conta
 ## Ending week of Feb 27th
 
 | End of Sprint 1 Task | Who did it? |
-| ---- | ---- |
+| :---- | :---- |
 | Update Release Plans      | - |
 | Update requirements from client meeting | - |
 | Update Story Map | - |
@@ -32,7 +34,7 @@ Management Tasks.
 Management Tasks.
 
 | Task                      | Assigned to          |
-| ------------------------- | -------------------- |
+| :------------------------ | :------------------- |
 | Leader                    | Bronte               |
 | Meeting minutes           | Kim                  |
 | Wiki maintainer           | Bronte, Kim          |
