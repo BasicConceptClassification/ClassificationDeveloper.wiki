@@ -9,19 +9,27 @@ Note: If your name is missed or some task you did is not mentioned, please conta
 
 ## Ending week of Feb 13th
 
+Management Tasks.
+
+| Task                      | Assigned to          |
+| ------------------------- | -------------------- |
+| Leader                    | Bronte              |
+| Meeting minutes           | Kim |
+| Wiki maintainer           | Bronte, Kim |
+
 End of Sprint 1 Tasks.
 
 | End of Sprint 1 Task | Who did it? |
 | ---- | ---- |
 | Update Release Plans      | - |
-| Update requirements from client meeting | - |
-| Create iteration burndown of task hours | Bronte? |
-| Create Release Burndown chart/table  | Bronte? |
-| Create Velocity chart/table | Bronte? |
-| Create accumulation of story points chart/table | Bronte? |
-| Update Story Map(?) to show progress of backlog | - |
+| Update requirements from client meeting | Kim |
+| Create iteration burndown of task hours | Bronte |
+| Create Release Burndown chart/table  | Bronte |
+| Create Velocity chart/table | Bronte |
+| Create accumulation of story points chart/table | Bronte |
+| Update Story Map | Bronte |
 | Architecture diagrams | Brandon? |
-| Acceptance Tests | - |
+| Acceptance Tests | Bronte |
 
 ## Ending week of Feb 6th
 
