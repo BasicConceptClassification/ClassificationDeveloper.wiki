@@ -35,11 +35,19 @@ Click on _BCCApplication_ so that it is hilighted. Click _FILE > View in Browser
         1. If you wish to use a different browser than Google Chrome, in the top bar there should be a Green Arrow with _Google Chrome_ to the right of it. Click on the tiny drop down arrow to the right of _Google Chrome_ and you should see other browser types listed such as _Internet Explorer_. Selecting a different browser should change the browser name next to the Green Arrow.
 
 ## Tests
-Each test must have:
+As we develop how our database is structured, we will have more detailed test cases.
 
-1. User Story ID  
-2. Short description of the expected behavior involved in the user story
-3. step by step procedure for the user and the expected result
+There are automated tests that will be in our Solution (project) in Neo4jTest project (directory). Those can be run by _TEST > Run > All Tests_. The rest of the tests are more manual and can be found below. 
+
+**It is important that Neo4j community is running. Until we can get deployment working it IS ASSUMED that Neo4j Community is running for each of these tests.**
+
+| TestId | T06_01 |
+| --- | ---: |
+| Description | When viewing search results, the user that is searching can click on a search result’s link to go to another page. |
+| Setup | Make sure there is some GLAM object/Classifiable in the database with a proper Url. |
+| Instructions |<ol><li>Navigate to a search page.</li><li>Enter any acceptable combination of Terms into the search bar.</li><li>Click the button ‘Search’.</li><li>Click on any of the search result urls.</li></ol> |
+| Expected Results | A new page should open up where the URL indicated it would go. |
+
 
 ## Unfinished User Stories
 Comment on which ones were not developed or tested.
