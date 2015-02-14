@@ -7,15 +7,35 @@ Note: If your name is missed or some task you did is not mentioned, please conta
 - [January 23, 2015](Weekly-Summaries#ending-week-of-jan-23rd)
 - [January 16, 2015](Weekly-Summaries#ending-week-of-jan-16th)
 
+## Ending week of Feb 27th
+
+| End of Sprint 1 Task | Who did it? |
+| ---- | ---- |
+| Update Release Plans      | - |
+| Update requirements from client meeting | - |
+| Update Story Map | - |
+| Update Iteration Burndown of task hours | - |
+| Update Release Burndown chart/table  | - |
+| Update Velocity chart/table | - |
+| Update accumulation of story points chart/table | - |
+| Update Architecture diagrams | Brandon? |
+| Update Acceptance Tests | - |
+
+
+
+## Ending week of Feb 20th
+
 ## Ending week of Feb 13th
+
+Management Tasks.
 
 Management Tasks.
 
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
-| Leader                    | Bronte              |
-| Meeting minutes           | Kim |
-| Wiki maintainer           | Bronte, Kim |
+| Leader                    | Bronte               |
+| Meeting minutes           | Kim                  |
+| Wiki maintainer           | Bronte, Kim          |
 
 End of Sprint 1 Tasks.
 
@@ -23,13 +43,13 @@ End of Sprint 1 Tasks.
 | ---- | ---- |
 | Update Release Plans      | Kim |
 | Update requirements from client meeting | Kim |
+| Update Story Map | Bronte |
 | Create iteration burndown of task hours | Bronte |
 | Create Release Burndown chart/table  | Bronte |
 | Create Velocity chart/table | Bronte |
 | Create accumulation of story points chart/table | Bronte |
-| Update Story Map | Bronte |
-| Architecture diagrams | Brandon |
-| Acceptance Tests | Bronte |
+| Create Architecture diagrams/document | Brandon |
+| Create Acceptance Tests | Bronte |
 
 ## Ending week of Feb 6th
 
@@ -37,9 +57,9 @@ Management Tasks.
 
 | Task                      | Assigned to          |
 | ------------------------- | -------------------- |
-| Leader                    | Bronte              |
-| Meeting minutes           | Kim |
-| Wiki maintainer           | Bronte, Kim? |
+| Leader                    | Bronte               |
+| Meeting minutes           | Kim                  |
+| Wiki maintainer           | Bronte, Kim          |
 
 This week we have to report to two other groups do a review of the requirements with them. The same occurs for our group and by Wednesday, Feb 4, at 23:59, we must have our requirements documentation updated with our repairs.
 
