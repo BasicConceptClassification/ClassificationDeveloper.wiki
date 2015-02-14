@@ -22,8 +22,8 @@ Original Tasks:
 [Click here for enlarged image](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/monitoring/sprint-tables/Sprint1_EstimatedHours.png)
 
 Extra Front end "tasks" that the front-end group made to keep track of which pages had been done.
-[[images/monitoring/sprint-tables/Sprint1_EstimatedHours_Extra.png]]
-[Click here for enlarged image](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/monitoring/sprint-tables/Sprint1_EstimatedHours_Extra.png)
+[[images/monitoring/sprint-tables/Sprint1_EstimatedHours_Ext.png]]
+[Click here for enlarged image](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/monitoring/sprint-tables/Sprint1_EstimatedHours_Ext.png)
 
 #### Sprint Summary
 Implementing the backend and integrating with the front-end took a little longer than expected, so sorting by relevancy did not happen. In fact, it was a bit misleading of a user story since the Story Map shows that we wanted to see a list of _possible_ results, not in _order of relevancy_.
