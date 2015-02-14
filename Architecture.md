@@ -16,11 +16,22 @@ At the deployment level, the system is designed to be published to AWS EC2 serve
 ## System Design
 
 #### Software Subsystems
-[[images/architecture/Component_Diagram.png]]
+
+[[images/architecture/Component_Diagram.png]]  
+
+_Fig 1: Component diagram. The system has 4 primary subsystems, Search, Classify, Neo4j and OpenAuth._
 
 #### Logical Model
-[[images/architecture/Class.png]]
+
+[[images/architecture/Class.png]]  
+
+_Fig 2: Class diagram. This is implemented as BCCLib and enforces data rules at the application level._
 
 #### Core Dynamic Behaviors
-[[images/architecture/Deployment_Diagram.png]]
-[[images/architecture/UML_InformationFlow_Diagram.png]]
+
+[[images/architecture/Deployment_Diagram.png]]  
+_Fig. 3: Deployment diagram. The deployment of this application leverages AWS services, but could be deployed to any system supporting the .NET framework and RDB systems._  
+
+[[images/architecture/UML_InformationFlow_Diagram.png]]  
+_Fig. 4: Data flow diagram. Search queries provided by the user are processed by the search engine, then the Neo4jDB is queried, which serves results back to the user._  
+ 
