@@ -7,6 +7,32 @@ This page will be updated at the very least at the end of a sprint, otherwise as
 - [Unfinished User Stories](Acceptance-Tests#unfinished-user-stories)
 
 ## Installation
+#### Pre-deployment
+Predeployment, (Sprint 0, 1,) if you wish to run our project you will need to follow the steps below to run our project locally on your computer. Once we have deployment we will provide steps for how you can access our site then. Until then, please follow the steps below to run our project locally on your own computer.
+
+1. Download and install _Visual Studio 2013 Ultimate Edition_. This will allow you to build our project and run it.
+
+1. Download and install _Neo4j Community Edition_. (The free edition essentially.) This is the database that our project will use.
+
+1. Optional: Get some data into your database. At the moment it’s semi-manual for adding data. At the end of Sprint 1 (Feb 13th) it is not necessary to have actual data in your Neo4j database.
+    1. Follow the instructions here:  
+    https://github.com/BasicConceptClassification/ClassificationDeveloper/tree/master/DummyData
+
+1. Leave Neo4j Community running with the database with data. Anytime the website needs anything from the database, it will require Neo4j to be running.
+
+1. On our project’s github main page:  
+https://github.com/BasicConceptClassification/ClassificationDeveloper
+You can download our project as a .zip file (the easy way) or you can clone it (if you are familiar with git). Remember where you download our project to.
+
+1. To run our website from Visual Studio 2013:
+Open up Visual Studio 2013 Ultimate Edition and select _FILE > Open > Open From Source Control_ and then navigate to where you downloaded our project.
+
+    1. On the right-hand-side (by default) in the _Team Explorer_ there should be two expandable sections: _Project_ and _Solutions_. Open up _Solutions_ and double click on the bolded _BasicConceptsClassification.sln_. This should have Visual Studio start opening the _Solution_, which is basically our project.
+
+    1. Once it has finished loading the _Solution_ (project) click the _Solution Explorer_. The file structure of our project and there should be a list of directories including _BCCApplication_, _BCCLib_, etc. 
+Click on _BCCApplication_ so that it is hilighted. Click _FILE > View in Browser (Google Chrome)_ and the project should build and then open a new tab in Google Chrome with our website!
+
+        1. If you wish to use a different browser than Google Chrome, in the top bar there should be a Green Arrow with _Google Chrome_ to the right of it. Click on the tiny drop down arrow to the right of _Google Chrome_ and you should see other browser types listed such as _Internet Explorer_. Selecting a different browser should change the browser name next to the Green Arrow.
 
 ## Tests
 Each test must have:
