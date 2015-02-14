@@ -21,14 +21,14 @@ End of Sprint 1 Tasks.
 
 | End of Sprint 1 Task | Who did it? |
 | ---- | ---- |
-| Update Release Plans      | - |
+| Update Release Plans      | Kim |
 | Update requirements from client meeting | Kim |
 | Create iteration burndown of task hours | Bronte |
 | Create Release Burndown chart/table  | Bronte |
 | Create Velocity chart/table | Bronte |
 | Create accumulation of story points chart/table | Bronte |
 | Update Story Map | Bronte |
-| Architecture diagrams | Brandon? |
+| Architecture diagrams | Brandon |
 | Acceptance Tests | Bronte |
 
 ## Ending week of Feb 6th
