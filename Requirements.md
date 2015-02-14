@@ -79,20 +79,38 @@ _About the Top Menu Bar_: The contents will change depending on whether the user
 - ‘Add’ (not shown here) is for a Classifier which allows them to add a new GLAM object to be classified.
 [[images/mockups/splash_page.jpg]]
 
+Current Version:
+[[images/screenshots/home_splash.png]]
+
 **Search (Aid) (Name undecided)**. This page allows the current user to just search. This page will also have more text about how to search than the splash page, but less than the ‘Help/About’ page, which is not explained here currently. The current user will be able to add any term they want from BCC below or remove a term from the search bar. The order of terms will generate different results, so the current user can also Swap the order of the terms.
 [[images/mockups/search_aid.jpg]]
+
+Current Version:
+[[images/screenshots/search_aid.png]]
 
 **Search Results**. Sorted by relevance. Each search result has a name, its concept string and the link to the website of the GLAM that currently holds that search result item. You can also start a new search here.
 [[images/mockups/search_res.jpg]]
 
+Current Version:
+[[images/screenshots/search_res.png]]
+
 **The Classification**. Any User can access this page and see the current terms in the Classification. If the User is a Classifier then they can suggest a term from this page.  
 [[images/mockups/the_classification.jpg]]
+
+Current Version:
+[[images/screenshots/classification.png]]
 
 **Contact Us**. Contact information. Can email for reasons such as requesting an account to start classifying your GLAM objects.
 [[images/mockups/contact_us.jpg]]
 
+Current Version:
+[[images/screenshots/contact_us.png]]
+
 **Login**. Generic Login page. Forgot username/password will take you to the Contact Us page where you can contact the administrator for your username/password. A sucessful login will take the classifier to the Classifier Splash Page.  
 [[images/mockups/login.jpg]]
+
+Current Version:
+[[images/screenshots/login.png]]
 
 **Classifier Splash Page**. Classifiers can search straight from this page just like the General User's splash Home page. In addition, they can classify GLAM objects from the list below that have not been classified yet, or they can add their own GLAM object and classify them. They can also view recently added terms and their recently classified items.    
 [[images/mockups/classifier_splash.jpg]]
