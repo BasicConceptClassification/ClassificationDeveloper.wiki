@@ -11,7 +11,7 @@ Note: If your name is missed or some task you did is not mentioned, please conta
 
 ## Ending week of Feb 27th
 
-| End of Sprint 1 Task | Who did it? |
+| End of Sprint 2 Task | Who did it? |
 | :---- | :---- |
 | Update Release Plans      | - |
 | Update requirements from client meeting | - |
