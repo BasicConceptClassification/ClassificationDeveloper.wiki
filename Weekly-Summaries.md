@@ -24,12 +24,19 @@ Note: If your name is missed or some task you did is not mentioned, please conta
 | Update Acceptance Tests | - |
 
 
-
 ## Ending week of Feb 20th
 
-## Ending week of Feb 13th
+Reading Week.
 
 Management Tasks.
+
+| Task                      | Assigned to          |
+| :------------------------ | :------------------- |
+| Leader                    | Bronte               |
+| Meeting minutes           | -                  |
+| Wiki maintainer           | Bronte, Kim          |
+
+## Ending week of Feb 13th
 
 Management Tasks.
 
