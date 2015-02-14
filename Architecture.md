@@ -34,4 +34,6 @@ _Fig. 3: Deployment diagram. The deployment of this application leverages AWS se
 
 [[images/architecture/UML_InformationFlow_Diagram.png]]  
 _Fig. 4: Data flow diagram. Search queries provided by the user are processed by the search engine, then the Neo4jDB is queried, which serves results back to the user._  
- 
+
+[[images/architecture/Artifact_Diagram.png]]  
+_Fig. 5: Artifact diagram. The system is stored and assembled by Visual Studio as an ASP.NET application._  
