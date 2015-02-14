@@ -30,6 +30,17 @@ We had set aside time for implementing the backend and integrating with the fron
 shows that we wanted to see a list of _possible_ results, not in _order of relevancy_. Therefore, R7 is moved to Sprint 2 to be completed.
 
 ## Sprint 2
+Original User stories for reference:  
+- R1: As a general user, I want to use the website’s search bar to search for items that can be found in art galleries, libraries, archives and museums on one website.
+- R2: As a user, I want to be able to search regardless of the type of user I am.
+- R3: As a general user, I want to be able to search for items by the terms provided by the administrator.
+- R20: As an administrator, I want to create new accounts for classifiers to log in to.
+- R23: As a general user, I want to change the order of my search terms to get different search results.
+
+Original Tasks:  
+[[images/monitoring/sprint-tables/Sprint2_EstimatedHours.png]]
+[Click here for enlarged image](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/monitoring/sprint-tables/Sprint2_EstimatedHours.png)
+
 ## Sprint 3
 ## Sprint 4
 ## Sprint 5
