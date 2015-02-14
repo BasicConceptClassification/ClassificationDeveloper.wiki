@@ -1,4 +1,4 @@
-## ToC
+## MM DD, 2015 (Type of Meeting)
 
 - [General Info](Meeting-2015-MM-DD#general)
 - [Agenda](Meeting-2015-MM-DD#agenda)
