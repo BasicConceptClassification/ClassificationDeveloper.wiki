@@ -15,9 +15,9 @@ Looking for all the important end of sprint items? Look not much further!
 ## Recent Meeting Notes
 Quick links for the most recent meetings.
 
+- [February 13th](Meeting-2015-2-13)
+- [February 12th](Meeting-2015-2-12)
 - [February 6th](Meeting-2015-2-6)
 - [February 3rd](Meeting-2015-2-3)
 - [January 30th](Meeting-2015-1-30)
-- [January 23rd](Meeting-2015-1-23)  
-- [January 22nd](Meeting-2015-1-22)
  
