@@ -2,13 +2,13 @@ Really, for the leader or anyone who wants to make sure we're on track.
 
 ## End of Each Sprint Tasks
 - client demo is ready
-    - whatever we have by Thursday midnight(?) will be the demo.
-- iteration plan for next sprint
+    - whatever we have by Thursday midnight(?) will be the demo pretty much.
+- [iteration plan for next sprint](Iteration-Planning) 
+    - update previous sprint's chart 
+    - add this sprint's chart
 - [update release plans](Requirements#planning) (make sure the description of each release and the corresponding user stories are correct)
     - update story map
-    - update backlog (adding user stories and checking off completed ones
 - [meeting minutes](Meetings) are all where they should be for that sprint
-- the next sprint of user stories are split down into developer tasks
 - [Requirements documentation is updated](Requirements), whatever was not mentioned above such as:
     - mockup storyboard matches product (each screen may not be accurate to the actual product?)
     - glossary
