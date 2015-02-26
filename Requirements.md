@@ -118,6 +118,18 @@ Current Version:
 **Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below and given a URL so when the GLAM object is searched, a user can follow the URL to find more information on the GLAM object. If a term that the classifier wishes to use is not in the list, they can suggest a new one.
 [[images/mockups/adding.jpg]]
 
+**Admin Modifying the Classification: Adding a Term**.
+Admin can click on a spot in the Classification to choose where to add the new term below. Both the location and the new name of the Term must be entered and validated before the new Term can be added below. A notification will be displayed if the add is successful or not.  
+[[images/mockups/admin_term_add.jpg]]
+
+**Admin Modifying the Classification: Moving a Term around**.
+The admin can select a Term to move and a Term to put the Term to be moved under. A notification will be displayed if the move is successful or not.  
+[[images/mockups/admin_term_move.jpg]]
+
+**Admin Modifying the Classification: Deleting a Term**.
+The admin can select a Term to delete. Warnings will be displayed if there are any Terms underneath the Term to be deleted and any GLAM Objects that will be affected by this change. A notification will be displayed if the delete was successful or not.  
+[[images/mockups/admin_term_delete.jpg]]
+
 [Click here to view the high level user interaction diagram](https://github.com/BasicConceptClassification/ClassificationDeveloper/wiki/images/requirements/h-l-u-d.png)
 
 ### Project Glossary
