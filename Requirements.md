@@ -15,7 +15,7 @@ Each user story is labeled as either High, Medium, or Low priority as H, M, L. T
 2. **H**: _1_: As a user, I want to be able to search regardless of the type of user I am.
 3. **H**: _2_: As a general user, I want to be able to search for items by the terms provided by the administrator.
 4. **L**: _2_: As a general user, I want to use a thesaurus when searching so that I can find the correct term to make my search more accurate.
-5. **M**: _1_: As a general user, when searching, I want a list of possible results sorted by relevance, that is items with the most number of matching relevant terms (in the correct order) and the least number of irrelevant terms are displayed first.
+5. **M**: _2_: As a general user, when searching, I want a list of possible results sorted by relevance, that is items with the most number of matching relevant terms (in the correct order) and the least number of irrelevant terms are displayed first.
 6. **M**: _1_: As a general user when viewing the search results, I would like to follow a link to the GLAM’s site of the particular item to find more information about the item.
 7. **H**: _1_: As a classifier, I want to be able to log in.
 8. [Deleted. Remaining blank until replaced by another story or ready to renumber the rest of the stories]
@@ -37,7 +37,12 @@ Each user story is labeled as either High, Medium, or Low priority as H, M, L. T
 24. **L**: _1_: As a classifier when I am suggesting a new term, I want to include a reason as to why the suggested term should be added to the Classification.
 25. **M**: _1_: As a classifier, I want to be able to access items that I have added and/or classified in the past.
 26. **L**: _1_: As a classifier, I want to be able to see a list of recently added, deleted, or modified allowed terms.
-27. **M**: _1_: As an administrator, I want to be able to edit the written content on the contact us, help/about, home, and search pages using an interactible page exclusive to me.
+27. **M**: _1_: As an administrator, I want to be able to edit the written content on the contact us, help/about, home, and search pages using an interactive page exclusive to me.
+28. **M**: _2_: As a classifier, I want to be notified when any of my classified GLAM objects have had their concept string modified by a removal of a Term by the admin.
+29. **H**: _1_: As a classifier when adding, editing, or classifying a GLAM object I want to be able to set the permission of the GLAM object to who can edit the information to either “Myself Only” or “Anyone in my GLAM”.
+30. **M**: _1_: As a classifier I want edit a Concept String of any of my GLAM objects that I have permission to classify.
+31. **L**: _1_: As a general user, I want to register a non-classifier account so I may receive updates and information about the project.
+
 
 
 ### Planning
@@ -48,19 +53,19 @@ For each sprint we've given a brief summary of the functionality we plan to rele
    - User Stories: None
 - Sprint 1 (Feb 13)
    - Functionality: Able to login and search for dummy items from our database.
-   - User Stories: 5, 6
+   - User Stories: 6, 7
 - Sprint 2 (Feb 27)
    - Functionality: Be able to search by terms only in the classification. Administrator can create and delete accounts of classifiers.
-   - User Stories: 1, 2, 3, 7, 20, 23
+   - User Stories: 1, 2, 3, 5 (partial), 20, 23
 - Sprint 3 (Mar 13)
-   - Functionality: Classifiers are able to add and classify by controlled vocabulary to the database. Administrator is able to browse the controlled vocabulary.
-   - User Stories: 9, 10, 11, 12, 15 (partial)
+   - Functionality: Classifiers are able to add and classify by controlled vocabulary to the database. Administrator is able to browse the controlled vocabulary. Admin will be able to Add and Move Terms around in the controlled vocabulary.
+   - User Stories: 9, 10, 11, 12, 15 (partial), 5 (continuing), 29
 - Sprint 4 (Mar 27)
    - Functionality: Classifiers can add new items to the database that are not yet classified. Normal users can send a request to have an account to classify items as well. Administrator can delete items that classifiers have added and can modify the terms in the controlled vocabulary.
-   - User Stories: 14, 15 (finish), 19, 21, 26
+   - User Stories: 14, 15 (finish), 19, 21, 26, 28
 - Sprint 5 (Apr 10)
    - Functionality: Searching using the thesaurus to use correct terms. Classifiers can view items not classified so they can classify them. Classifiers can suggest new classification terms. Administrator can update the thesaurus. Administrator can easily edit the written content on pages.
-   - User Stories: 4, 13, 16, 17, 18, 22, 24, 25, 27
+   - User Stories: 4, 13, 16, 17, 18, 22, 24, 25, 27, 30, 31
 
 [[images/requirements/story_map.PNG]]
 
