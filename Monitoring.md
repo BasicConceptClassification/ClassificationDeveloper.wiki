@@ -11,12 +11,12 @@ In addition you can also view the [weekly summaries](Weekly-Summaries) for other
 <table>
   <tbody>
     <tr>
-      <td align="left">Chart</td>
       <td align="left">Table</td>
+      <td align="left">Chart</td>
     </tr>
     <tr>
-      <td>[[images/monitoring/sprint-tables/Sprint1_Velocity_Table.png]]</td>
-      <td>[[images/monitoring/Velocity_Sprint1.jpg]]</td>
+      <td>[[images/monitoring/sprint-tables/Sprint_Velocity_Table.png]]</td>
+      <td>[[images/monitoring/Sprint_Velocity.jpg]]</td>
    </tr>
   </tbody>
 </table>
@@ -25,12 +25,12 @@ In addition you can also view the [weekly summaries](Weekly-Summaries) for other
 <table>
   <tbody>
     <tr>
-      <td align="left">Chart</td>
       <td align="left">Table</td>
+      <td align="left">Chart</td>
     </tr>
     <tr>
-      <td>[[images/monitoring/sprint-tables/Sprint1_Accumulation_Table.png]]</td>
-      <td>[[images/monitoring/AccumulationChart_Sprint1.jpg]]</td>
+      <td>[[images/monitoring/sprint-tables/Sprint_Accumulation_Yable.png]]</td>
+      <td>[[images/monitoring/Sprint_AccumulationChart.jpg]]</td>
     </tr>
   </tbody>
 </table>
@@ -39,12 +39,12 @@ In addition you can also view the [weekly summaries](Weekly-Summaries) for other
 <table>
   <tbody>
     <tr>
-      <td align="left">Chart</td>
       <td align="left">Table</td>
+      <td align="left">Chart</td>
     </tr>
     <tr>
-      <td>[[images/monitoring/sprint-tables/Sprint1_Burndown_Table.png]]</td>
-      <td>[[images/monitoring/BurndownChart_sprint1.jpg]]</td>
+      <td>[[images/monitoring/sprint-tables/Sprint_Burndown_Table.png]]</td>
+      <td>[[images/monitoring/Sprint_BurndownChart.jpg]]</td>
    </tr>
   </tbody>
 </table>
@@ -55,8 +55,8 @@ In addition you can also view the [weekly summaries](Weekly-Summaries) for other
 <table>
   <tbody>
     <tr>
-      <td align="left">Chart</td>
       <td align="left">Table</td>
+      <td align="left">Chart</td>
     </tr>
     <tr>
       <td>[[images/monitoring/sprint-tables/Sprint1_Iteration_Bd_Table.png]]</td>
@@ -64,7 +64,22 @@ In addition you can also view the [weekly summaries](Weekly-Summaries) for other
     </tr>
   </tbody>
 </table>
+
 #### Sprint 2
+
+<table>
+  <tbody>
+    <tr>
+      <td align="left">Table</td>
+      <td align="left">Chart</td>
+    </tr>
+    <tr>
+      <td>[[images/monitoring/sprint-tables/Sprint2_Iteration_Bd_Table.png]]</td>
+      <td>[[images/monitoring/Sprint2_IterationBurndown.png]]</td>
+    </tr>
+  </tbody>
+</table>
+
 #### Sprint 3
 #### Sprint 4
 #### Sprint 5 

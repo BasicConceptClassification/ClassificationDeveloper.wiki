@@ -116,7 +116,7 @@ Current Version:
 [[images/mockups/classifier_splash.jpg]]
 
 **Adding/Classifying a GLAM object**. Each GLAM object needs a name. It can be classified by the terms shown in the list below and given a URL so when the GLAM object is searched, a user can follow the URL to find more information on the GLAM object. If a term that the classifier wishes to use is not in the list, they can suggest a new one.
-[[images/mockups/adding.jpg]]
+[[images/mockups/classify.jpg]]
 
 **Admin Modifying the Classification: Adding a Term**.
 Admin can click on a spot in the Classification to choose where to add the new term below. Both the location and the new name of the Term must be entered and validated before the new Term can be added below. A notification will be displayed if the add is successful or not.  
