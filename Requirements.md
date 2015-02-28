@@ -131,6 +131,10 @@ Admin can click on a spot in the Classification to choose where to add the new t
 The admin can select a Term to move and a Term to put the Term to be moved under. A notification will be displayed if the move is successful or not.  
 [[images/mockups/admin_term_move.jpg]]
 
+**Admin Modifying the Classification: Renaming a Term**.
+The admin can select a Term to rename it. If the new Term name matches a Term name of another Term that already exists, it cannot be renamed. A notification will be displayed if the delete was successful or not.  
+[[images/mockups/admin_term_rename.jpg]]
+
 **Admin Modifying the Classification: Deleting a Term**.
 The admin can select a Term to delete. Warnings will be displayed if there are any Terms underneath the Term to be deleted and any GLAM Objects that will be affected by this change. A notification will be displayed if the delete was successful or not.  
 [[images/mockups/admin_term_delete.jpg]]
