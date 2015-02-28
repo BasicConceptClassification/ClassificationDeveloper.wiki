@@ -16,7 +16,7 @@ In addition you can also view the [weekly summaries](Weekly-Summaries) for other
     </tr>
     <tr>
       <td>[[images/monitoring/sprint-tables/Sprint_Velocity_Table.png]]</td>
-      <td>[[images/monitoring/Sprint_Velocity.jpg]]</td>
+      <td>[[images/monitoring/Sprint_Velocity.png]]</td>
    </tr>
   </tbody>
 </table>
@@ -29,8 +29,8 @@ In addition you can also view the [weekly summaries](Weekly-Summaries) for other
       <td align="left">Chart</td>
     </tr>
     <tr>
-      <td>[[images/monitoring/sprint-tables/Sprint_Accumulation_Yable.png]]</td>
-      <td>[[images/monitoring/Sprint_AccumulationChart.jpg]]</td>
+      <td>[[images/monitoring/sprint-tables/Sprint_Accumulation_Table.png]]</td>
+      <td>[[images/monitoring/Sprint_Accumulation.png]]</td>
     </tr>
   </tbody>
 </table>
@@ -44,7 +44,7 @@ In addition you can also view the [weekly summaries](Weekly-Summaries) for other
     </tr>
     <tr>
       <td>[[images/monitoring/sprint-tables/Sprint_Burndown_Table.png]]</td>
-      <td>[[images/monitoring/Sprint_BurndownChart.jpg]]</td>
+      <td>[[images/monitoring/Sprint_Burndown.png]]</td>
    </tr>
   </tbody>
 </table>
