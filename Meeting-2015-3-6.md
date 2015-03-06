@@ -6,7 +6,7 @@
 - [Tasks](Meeting-2015-3-6#tasks)
 
 ### General
-**Purpose:** Client Meeting.
+**Purpose:** Developer Meeting.
 
 **Date and Time:** March 6, 2015, CSC 3-50 at 12:00.
 
