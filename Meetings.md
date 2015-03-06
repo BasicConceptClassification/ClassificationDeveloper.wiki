@@ -7,10 +7,13 @@ Topics on these pages will be added to their proper agendas as meeting dates are
 
 Listed by date, with the oldest at the bottom. Each meeting has its own page with the meeting agenda, minutes and tasks.
 
+* **End of Sprint 3**
+* [March 13, 2015 (Bi-Weekly Client Meeting)](Meeting-2015-3-13)
+* [March 6, 2015 (Bi-Weekly Developer Meeting)](Meeting-2015-3-6)
 * **End of Sprint 2**
-* [_February 27, 2015 (Bi-Weekly Client Meeting)_](Meeting-2015-2-27)
-* [_February 26, 2015 (Extra Developer Meeting)_](Meeting-2015-2-26)
-* [_February 24, 2015 (Extra Developer Meeting)_](Meeting-2015-2-24)
+* [February 27, 2015 (Bi-Weekly Client Meeting)](Meeting-2015-2-27)
+* [February 26, 2015 (Extra Developer Meeting)](Meeting-2015-2-26)
+* [February 24, 2015 (Extra Developer Meeting)](Meeting-2015-2-24)
 * **End of Sprint 1**
 * [February 13, 2015 (Bi-Weekly Client Meeting)](Meeting-2015-2-13)
 * [February 12, 2015 (Extra Developer Meeting)](Meeting-2015-2-12)
