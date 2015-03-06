@@ -48,7 +48,7 @@ Original User stories for reference:
 - R11: As a classifier, I want to be able to classify items using terms from a collection of allowed terms.
 - R12: As a classifier, I want to add my new items from my art gallery, library, archive or museum to the website so they can be classified.
 - R15: (partial): As an administrator of the website, I want to use the website to **add**, delete, rename, and **order the terms** used when classifying items.
-5 (continuing): As a general user, when searching, I want a list of possible results sorted by relevance….
+- R5 (continuing): As a general user, when searching, I want a list of possible results sorted by relevance….
 - R29: As a classifier when adding/editing/classifying a new GLAM object I want to be able to set the permission of the GLAM object to who can edit the information to either “Myself Only” or “Anyone in my GLAM”.
 
 [[images/monitoring/sprint-tables/Sprint3_EstimatedHours_p1.png]]
