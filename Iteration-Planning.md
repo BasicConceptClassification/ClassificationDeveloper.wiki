@@ -43,6 +43,7 @@ Original Tasks:
 
 ## Sprint 3
 Original User stories for reference:  
+- R9: As a classifier, I want to classify the items found in my art gallery, library, archive or museum using one website
 - R10: As a classifier, I want to be able to classify items using the classification scheme defined by administrator.
 - R11: As a classifier, I want to be able to classify items using terms from a collection of allowed terms.
 - R12: As a classifier, I want to add my new items from my art gallery, library, archive or museum to the website so they can be classified.
