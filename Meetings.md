@@ -9,6 +9,7 @@ Listed by date, with the oldest at the bottom. Each meeting has its own page wit
 
 * **End of Sprint 3**
 * [March 13, 2015 (Bi-Weekly Client Meeting)](Meeting-2015-3-13)
+* [March 12, 2015 (Extra Developer Meeting)](Meeting-2015-3-12)
 * [March 6, 2015 (Bi-Weekly Developer Meeting)](Meeting-2015-3-6)
 * **End of Sprint 2**
 * [February 27, 2015 (Bi-Weekly Client Meeting)](Meeting-2015-2-27)
