@@ -17,5 +17,15 @@
 **Main recorder:** 
 
 ### Agenda
+- Fill in your sprint hours
+- Where are we at?
+    - Adding a Classifiable
+    - Fixing up DB data
+    - Modifying the controlled Vocabulary
+    - Deployment
+- Review "future tasks" and discuss/assign
+- Do we need an extra work session meeting next week?
+
 ### Minutes
+
 ### Tasks
