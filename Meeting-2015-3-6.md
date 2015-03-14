@@ -10,11 +10,11 @@
 
 **Date and Time:** March 6, 2015, CSC 3-50 at 12:00.
 
-**Meeting Time:** 
+**Meeting Time:** 60min
 
-**Members present:**
+**Members present:** Brandon, Bronte, Jerry, Kim, Yu
 
-**Main recorder:** 
+**Main recorder:** Kim
 
 ### Agenda
 - Fill in your sprint hours
