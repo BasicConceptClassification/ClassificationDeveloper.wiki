@@ -1,8 +1,3 @@
-### Current discussion topics
-Topics on these pages will be added to their proper agendas as meeting dates are decided.
-* [For developers](Meeting-Dev-Topics)
-* [For client](Meeting-Client-Topics) 
-
 ### Meeting Agenda and Minutes
 
 Listed by date, with the oldest at the bottom. Each meeting has its own page with the meeting agenda, minutes and tasks.
