@@ -34,6 +34,10 @@
     - work plan, Kim?
 - deployment plan (friday/sat???)
 - meet up over weekend(?) to work on presentation (sun/mon?)
+- cleanup backend tests
+    - should create some initial data because...yeah.
+    - all tests should pass, based on the initial data.
+- explore front end tests
 
 ### Minutes
 
