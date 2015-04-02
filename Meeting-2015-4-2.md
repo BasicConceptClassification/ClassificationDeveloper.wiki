@@ -75,8 +75,8 @@
 - Another meeting Monday @ Noon, via Skype/Google Hangouts, if problem email Bronte
 
 ### Tasks
-- **Brandon:** refactor delTerm or add a new function to remove the term and edit all the classifiables who are affected (conceptstring, status = adminModified), written content, sat night/sun morning, new deployment (email us), reviewing architecture 
-- **Bronte:** adding more data, refactoring unit tests, suggest term thing(?), front end unit testing?
+- **Brandon:** refactor delTerm or add a new function to remove the term and edit all the classifiables who are affected (conceptstring, status = adminModified), written content, sat night/sun morning, new deployment (email us), reviewing architecture - making sure “all” dependencies are included.
+- **Bronte:** adding more data, refactoring unit tests, suggest term thing(?), front end unit testing, adding default users for the basic GLAMs
 - **Jerry:** term modifications w/ tree thing, adding terms to a search bar
 - **Kim:** suggest term thing, presentation slides (outline, etc), making video, looking over acceptance tests
-- **Yu:** delete terms when there are classifiables with those terms in the concept string (user delTerm(?))
+- **Yu:** delete terms when there are classifiables with those terms in the concept string (use delTerm(?))
