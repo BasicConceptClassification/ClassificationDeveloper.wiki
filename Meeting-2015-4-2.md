@@ -10,11 +10,11 @@
 
 **Date and Time:** April 2, 2015 , CSC 3-50 at 11:00.
 
-**Meeting Time:**
+**Meeting Time:** 50 minutes.
 
-**Members present:** 
+**Members present:** Brandon, Bronte, Jerry, Kim, Yu.
 
-**Main recorder:**
+**Main recorder:** Kim.
 
 ### Agenda
 - Fixes: editClassifiable.aspx
@@ -51,5 +51,32 @@
 - explore front end tests
 
 ### Minutes
+- Stuff we got working/worked on
+    - Classifiable home page has been edited
+    - Got password stuffs working
+    - Finished the term stuffs
+    - Changed coding in the search results
+    - Edit classifiable should be fine
+    - Site doesn't crash, has error message instead
+- Do we still need mockups directory? No.
+- Fill in hours 
+- Need to get another deployment up soon
+- May need to switch up some of the presentations
+    - Wed to Fri... does not effect us
+    - Should have presentation done for Wed just to be on the safe side
+    - Tuesday (have another meeting?), have presentation outline done for sure
+    - Go over presentation together (weekend)
+- Sunday latest to start video (practice earlier?), have most recent deployment up
+    - Show more what the classifier does than the Admin
+- Some of our architecture wrong?
+    - Add "all" dependencies. Maybe just the main ones.
+- Make sure that acceptance tests are up to date (Kim)
+- Bronte going to add more data
+- Another meeting Monday @ Noon, via Skype/Google Hangouts, if problem email Bronte
 
 ### Tasks
+- **Brandon:** refactor delTerm or add a new function to remove the term and edit all the classifiables who are affected (conceptstring, status = adminModified), written content, sat night/sun morning, new deployment (email us), reviewing architecture 
+- **Bronte:** adding more data, refactoring unit tests, suggest term thing(?), front end unit testing?
+- **Jerry:** term modifications w/ tree thing, adding terms to a search bar
+- **Kim:** suggest term thing, presentation slides (outline, etc), making video, looking over acceptance tests
+- **Yu:** delete terms when there are classifiables with those terms in the concept string (user delTerm(?))
