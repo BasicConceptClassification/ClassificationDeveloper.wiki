@@ -35,6 +35,14 @@
 - Status: Modifying content on pages
     - work plan?
 - Fixes: Sometimes concept strings are displayed in reverse order. [Bronte]
+- A to be classifier can leave their email to want to become a classifier by registering...but then what?
+    - edit all users page? Be able to make them classifiers? (and vice versa?)
+- Do we want admin to get notifications? (if yes, then needs to be added to graph DB).
+- Create default uses for the GLAMs we already have?
+- remove mockups, modify dummydata to have starting data.
+- Refactor: terms have id, lower
+    - Brandon, do you use any of these in your term modification queries? If not, they are not needed anymore, I don't think. rawTerm can acta as an id, and lower was just for merging the test set originally.
+- Refactor: Classifier so that it needs email and username as well, not just GLAM?
 - deployment plan (friday/sat???)
 - meet up over weekend(?) to work on presentation (sun/mon?)
 - cleanup backend tests
