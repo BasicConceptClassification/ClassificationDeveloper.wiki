@@ -4,6 +4,7 @@ Listed by date, with the oldest at the bottom. Each meeting has its own page wit
 
 * **End of Sprint 5**
 * [April 7, 2015 (Extra Developer Meeting)](Meeting-2015-4-7)
+* [April 6, 2015 (Extra Developer Meeting)](Meeting-2015-4-6)
 * [April 4, 2015 (Extra Developer Meeting)](Meeting-2015-4-2)
 * **End of Sprint 4**
 * [March 27, 2015 (Bi-Weekly Client Meeting)](Meeting-2015-3-27)
