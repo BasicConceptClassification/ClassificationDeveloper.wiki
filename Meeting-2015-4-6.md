@@ -18,6 +18,9 @@
 
 ### Agenda
 - Review what's been done by everyone
+    - how does the AdminPage Tree work? Tried adding to it but it failed?
+        - If some of the controls are wonky, maybe we could have the old controls....? Just in case?
+        - Will delete be able to show all the classifiables affected before it deletes? (Can it show up in the dialog box?) 
 - Outstanding issues?:
     - Remove term and affecting classifiables??? Needs to be done **soon**.
     - Still want to drag and drop or leave with what we have
