@@ -18,10 +18,20 @@
 
 ### Agenda
 - Review what's been done by everyone
-- Outstanding issues:
+- Outstanding issues?:
     - Remove term and affecting classifiables??? Needs to be done **soon**.
     - Still want to drag and drop or leave with what we have
     - Test clean ups
+- client items:
+    - edit should be fixed now
+    - Modify content: Home and Contact pages. "Any page would be useful".
+    - add the eight examples of GLAM Objects to DB and put on Classification Page
+        - if we can take the site down for syncing, then maybe Bronte should get around to adding those datasets
+            - default users for the 3 GLAMs on SQL side
+            - Ach-w/e GLAM
+            - GLAM Objects the client wanted for examples
+            - fix those GLAM Objects that didn't have their terms deleted properly
+    - term deletion affects the Classifiable's concept string?
 - Hours!
 - Presentation work!
     - slides
