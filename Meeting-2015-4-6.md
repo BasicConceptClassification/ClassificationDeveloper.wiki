@@ -36,6 +36,8 @@
             - GLAM Objects the client wanted for examples
             - fix those GLAM Objects that didn't have their terms deleted properly
     - term deletion affects the Classifiable's concept string?
+- misc:
+    - email password should be changed and kept hidden
 - Hours!
 - Presentation work!
     - slides
