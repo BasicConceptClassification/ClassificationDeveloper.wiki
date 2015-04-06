@@ -18,7 +18,7 @@
 
 ### Agenda
 - Review what's been done by everyone
-    - how does the AdminPage Tree work? Tried adding to it but it failed? Does moving a term get saved?
+    - how does the AdminPage Tree work? Tried adding to it but it shows a fail message? And the added term doesn't show up unless the page is refreshed. Does moving a term get saved?
         - If some of the controls are wonky, maybe we could have the old controls....? Just in case?
         - Will delete be able to show all the classifiables affected before it deletes? (Can it show up in the dialog box?) 
         - can the tree be dynamically loaded? (See other pages for examples)
