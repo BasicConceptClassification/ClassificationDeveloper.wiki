@@ -10,11 +10,11 @@
 
 **Date and Time:** April 6, 2015, Google Hangouts!
 
-**Meeting Time:**
+**Meeting Time:** 50 min.
 
-**Members present:**
+**Members present:** Brandon, Bronte, Jerry, Yu.
 
-**Main recorder:**
+**Main recorder:** Bronte
 
 ### Agenda
 - Review what's been done by everyone
@@ -45,5 +45,15 @@
     - can it be done for Wednesday?
 
 ### Minutes
+- Discussed the above. Made tasks below.
+- worked on lessons learned slides
 
 ### Tasks
+- Brandon: Modifying content try home and contact us, maybe other pages.
+- Brandon: Look at delTerm or whatever, making sure that stuff is working on the frontend.
+- Bronte: Add new data to DB as client requested.
+- Jerry: Load entire tree on AdminPage. Also, fix errors with add, and make sure the tree is updated "automatically" rather than on refresh.
+- Jerry: Terms to search bar tomorrow
+- Yu: Work with Brandon on delTerm?
+- ???: Admin email stuff should be more secure!
+- Everyone: Add your lessons learned! (If you haven't already)
