@@ -39,7 +39,7 @@
 - Hours!
 - Presentation work!
     - slides
-    - video progress and script
+    - video progress and script (also any updates acceptance tests...?)
     - can it be done for Wednesday?
 
 ### Minutes
