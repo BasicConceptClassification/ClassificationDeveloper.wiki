@@ -3,6 +3,7 @@
 Listed by date, with the oldest at the bottom. Each meeting has its own page with the meeting agenda, minutes and tasks.
 
 * **End of Sprint 5**
+* [April 9, 2015 (Extra Developer Meeting)](Meeting-2015-4-9)
 * [April 7, 2015 (Extra Developer Meeting)](Meeting-2015-4-7)
 * [April 6, 2015 (Extra Developer Meeting)](Meeting-2015-4-6)
 * [April 4, 2015 (Extra Developer Meeting)](Meeting-2015-4-2)
