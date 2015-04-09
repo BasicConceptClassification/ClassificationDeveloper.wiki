@@ -24,6 +24,7 @@
     - term modification
         - can't seem to rename?
             - once that's working, will do the update and notification thing for rename
+        - does move work? can't remember - test?
     - double clicking terms to the search bar works!
         - "would be nice" if it that worked on the ClassOb, EditClassifiable, SuggestTerm pages, but don't want anything to break last minute...
 - other minor issues?
