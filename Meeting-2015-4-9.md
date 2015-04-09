@@ -21,6 +21,8 @@
 - Talk about requirements that we didn't hit (just so everyone knows)
 - Status on...
     - term modification
+        - can't seem to rename?
+            - once that's working, will do the update and notification thing for rename
     - double clicking terms to the search bar works!
         - "would be nice" if it that worked on the ClassOb, EditClassifiable, SuggestTerm pages, but don't want anything to break last minute...
 - other minor issues?
