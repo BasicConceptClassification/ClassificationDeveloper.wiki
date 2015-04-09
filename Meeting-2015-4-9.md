@@ -17,6 +17,7 @@
 **Main recorder:**
 
 ### Agenda  
+- **Hours so far**
 - Go over presentation
 - Talk about requirements that we didn't hit (just so everyone knows)
 - Status on...
@@ -28,7 +29,10 @@
 - other minor issues?
     - when admin adds a new classifier/user(?), automatically logs in as them
     - maybe search results should show the results automatically?
-
+    - Assemblies or w/e should maybe be resolved? AKA a fresh clone of the repo SHOULD be able to run without haveing to reinstall some package.
+- Work on documents to hand in (See End of Sprint 5 Changes for a checklist of sorts). Mainly:
+    - Architecture
+    - Acceptance tests
 
 ### Minutes  
 
